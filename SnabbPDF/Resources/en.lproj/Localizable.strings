@@ -1,0 +1,93 @@
+/* English */
+"app.name" = "SnabbPDF";
+"home.documents" = "My documents";
+"home.empty" = "No documents yet. Scan or import a PDF to get started.";
+"tool.scan" = "Scan document";
+"tool.photos" = "Photos to PDF";
+"tool.import" = "Import PDF";
+"tool.merge" = "Merge PDFs";
+"pro.button" = "Pro";
+
+"action.organize" = "Pages";
+"action.sign" = "Sign";
+"action.compress" = "Compress";
+"action.toImages" = "To images";
+"action.share" = "Share";
+"action.cancel" = "Cancel";
+"action.save" = "Save";
+"action.done" = "Done";
+"action.delete" = "Delete";
+"action.ok" = "OK";
+
+"organize.title" = "Pages";
+"organize.page %lld" = "Page %lld";
+"organize.hint" = "Tap Edit to drag pages into a new order. Swipe left to delete a page.";
+"organize.rotateLeft" = "Rotate left";
+"organize.rotateRight" = "Rotate right";
+"organize.extract" = "Export this page";
+
+"editor.title" = "Sign & annotate";
+"editor.signature" = "Signature";
+"editor.text" = "Text";
+"editor.highlight" = "Highlight";
+"editor.pageOf %lld %lld" = "Page %1$lld of %2$lld";
+"editor.textPrompt" = "Add text";
+"editor.textPlaceholder" = "e.g. name, date, personal number";
+"editor.add" = "Add";
+
+"sign.title" = "Your signature";
+"sign.drawHere" = "Draw your signature with your finger";
+"sign.clear" = "Clear";
+"sign.useSaved" = "Use saved signature";
+
+"compress.title" = "Compress PDF";
+"compress.original" = "Current size";
+"compress.target" = "Size limit";
+"compress.target.none" = "Choose quality myself";
+"compress.targetFooter" = "Many upload forms (e.g. Försäkringskassan, Skatteverket, job applications) have a size limit. Pick it and we'll find the best quality that fits.";
+"compress.level" = "Quality";
+"compress.level.low" = "High quality";
+"compress.level.low.detail" = "Light compression, sharp text";
+"compress.level.medium" = "Balanced";
+"compress.level.medium.detail" = "Recommended for most uploads";
+"compress.level.high" = "Smallest file";
+"compress.level.high.detail" = "Strong compression, lower image quality";
+"compress.start" = "Compress";
+"compress.result" = "Result";
+"compress.newSize" = "New size";
+"compress.reduced %lld" = "%lld%% smaller – saved to My documents";
+"compress.couldNotReach" = "Couldn't get under the limit – this is the smallest possible version.";
+"compress.alreadySmall" = "The file is already under the limit. You can upload it as it is.";
+"compress.notSmaller" = "This PDF is already well optimised – compressing wouldn't make it smaller.";
+
+"merge.title" = "Merge PDFs";
+"merge.hint" = "Tap the documents in the order you want them merged.";
+"merge.action" = "Merge";
+
+"export.format" = "Export pages as images";
+"export.jpg" = "JPG (smaller)";
+"export.png" = "PNG (lossless)";
+
+"pro.title" = "SnabbPDF Pro";
+"pro.subtitle" = "Everything you need for forms, contracts and uploads.";
+"pro.feature.compress" = "Compress to any size limit (1, 2, 5 MB)";
+"pro.feature.sign" = "Sign, add text and highlight";
+"pro.feature.merge" = "Merge unlimited PDFs";
+"pro.feature.images" = "Export pages as JPG/PNG";
+"pro.feature.privacy" = "Everything stays on your iPhone – nothing is uploaded";
+"pro.lifetime" = "Lifetime";
+"pro.lifetime.desc" = "Pay once, keep forever";
+"pro.monthly" = "Monthly";
+"pro.monthly.desc" = "Cancel anytime";
+"pro.bestValue" = "BEST VALUE";
+"pro.restore" = "Restore purchases";
+"pro.terms" = "Terms of use";
+"pro.privacy" = "Privacy policy";
+"pro.loading" = "Loading…";
+
+"name.scan" = "Scan";
+"name.photos" = "Photos";
+"name.merged" = "Merged";
+"suffix.signed" = "signed";
+"suffix.compressed" = "compressed";
+"scanner.unsupported" = "The document scanner isn't available on this device.";

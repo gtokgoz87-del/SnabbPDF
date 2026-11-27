@@ -1,0 +1,52 @@
+{
+  "identifier" : "5A1B2C3D",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "99.0",
+      "familyShareable" : true,
+      "internalID" : "6450000001",
+      "localizations" : [
+        { "description" : "Unlock all Pro tools forever", "displayName" : "Pro Lifetime", "locale" : "en_US" },
+        { "description" : "Lås upp alla Pro-verktyg för alltid", "displayName" : "Pro Livstid", "locale" : "sv" },
+        { "description" : "Tüm Pro araçlarını kalıcı olarak aç", "displayName" : "Pro Ömür Boyu", "locale" : "tr" }
+      ],
+      "productID" : "se.example.snabbpdf.pro.lifetime",
+      "referenceName" : "Pro Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_locale" : "sv_SE",
+    "_storefront" : "SWE"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000001",
+      "localizations" : [],
+      "name" : "SnabbPDF Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "19.0",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6450000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            { "description" : "All Pro tools, cancel anytime", "displayName" : "Pro Monthly", "locale" : "en_US" },
+            { "description" : "Alla Pro-verktyg, avsluta när du vill", "displayName" : "Pro Månad", "locale" : "sv" },
+            { "description" : "Tüm Pro araçları, istediğin zaman iptal", "displayName" : "Pro Aylık", "locale" : "tr" }
+          ],
+          "productID" : "se.example.snabbpdf.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "21000001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : { "major" : 3, "minor" : 0 }
+}

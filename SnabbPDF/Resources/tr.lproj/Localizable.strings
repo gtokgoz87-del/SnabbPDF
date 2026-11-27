@@ -1,0 +1,93 @@
+/* Türkçe */
+"app.name" = "SnabbPDF";
+"home.documents" = "Belgelerim";
+"home.empty" = "Henüz belge yok. Başlamak için bir belge tara veya PDF içe aktar.";
+"tool.scan" = "Belge tara";
+"tool.photos" = "Fotoğraftan PDF";
+"tool.import" = "PDF içe aktar";
+"tool.merge" = "PDF birleştir";
+"pro.button" = "Pro";
+
+"action.organize" = "Sayfalar";
+"action.sign" = "İmzala";
+"action.compress" = "Sıkıştır";
+"action.toImages" = "Görsele";
+"action.share" = "Paylaş";
+"action.cancel" = "Vazgeç";
+"action.save" = "Kaydet";
+"action.done" = "Bitti";
+"action.delete" = "Sil";
+"action.ok" = "Tamam";
+
+"organize.title" = "Sayfalar";
+"organize.page %lld" = "Sayfa %lld";
+"organize.hint" = "Sırayı değiştirmek için Düzenle'ye dokunup sayfaları sürükle. Silmek için sola kaydır.";
+"organize.rotateLeft" = "Sola döndür";
+"organize.rotateRight" = "Sağa döndür";
+"organize.extract" = "Bu sayfayı dışa aktar";
+
+"editor.title" = "İmzala & not ekle";
+"editor.signature" = "İmza";
+"editor.text" = "Metin";
+"editor.highlight" = "Vurgula";
+"editor.pageOf %lld %lld" = "Sayfa %1$lld / %2$lld";
+"editor.textPrompt" = "Metin ekle";
+"editor.textPlaceholder" = "ör. ad, tarih, kişisel numara";
+"editor.add" = "Ekle";
+
+"sign.title" = "İmzan";
+"sign.drawHere" = "İmzanı parmağınla çiz";
+"sign.clear" = "Temizle";
+"sign.useSaved" = "Kayıtlı imzayı kullan";
+
+"compress.title" = "PDF sıkıştır";
+"compress.original" = "Mevcut boyut";
+"compress.target" = "Boyut sınırı";
+"compress.target.none" = "Kaliteyi kendim seçeyim";
+"compress.targetFooter" = "Birçok yükleme formunun (ör. Försäkringskassan, Skatteverket, iş başvuruları) boyut sınırı var. Sınırı seç, sığan en iyi kaliteyi biz bulalım.";
+"compress.level" = "Kalite";
+"compress.level.low" = "Yüksek kalite";
+"compress.level.low.detail" = "Hafif sıkıştırma, net yazı";
+"compress.level.medium" = "Dengeli";
+"compress.level.medium.detail" = "Çoğu yükleme için önerilir";
+"compress.level.high" = "En küçük dosya";
+"compress.level.high.detail" = "Güçlü sıkıştırma, düşük görüntü kalitesi";
+"compress.start" = "Sıkıştır";
+"compress.result" = "Sonuç";
+"compress.newSize" = "Yeni boyut";
+"compress.reduced %lld" = "%%%lld daha küçük – Belgelerim'e kaydedildi";
+"compress.couldNotReach" = "Sınırın altına inilemedi – bu mümkün olan en küçük sürüm.";
+"compress.alreadySmall" = "Dosya zaten sınırın altında. Olduğu gibi yükleyebilirsin.";
+"compress.notSmaller" = "Bu PDF zaten iyi optimize edilmiş – sıkıştırmak boyutunu küçültmez.";
+
+"merge.title" = "PDF birleştir";
+"merge.hint" = "Belgelere birleştirilmesini istediğin sırayla dokun.";
+"merge.action" = "Birleştir";
+
+"export.format" = "Sayfaları görsel olarak dışa aktar";
+"export.jpg" = "JPG (daha küçük)";
+"export.png" = "PNG (kayıpsız)";
+
+"pro.title" = "SnabbPDF Pro";
+"pro.subtitle" = "Formlar, sözleşmeler ve yüklemeler için ihtiyacın olan her şey.";
+"pro.feature.compress" = "İstediğin boyut sınırına sıkıştır (1, 2, 5 MB)";
+"pro.feature.sign" = "İmzala, metin ekle ve vurgula";
+"pro.feature.merge" = "Sınırsız PDF birleştir";
+"pro.feature.images" = "Sayfaları JPG/PNG olarak dışa aktar";
+"pro.feature.privacy" = "Her şey iPhone'unda kalır – hiçbir şey yüklenmez";
+"pro.lifetime" = "Ömür boyu";
+"pro.lifetime.desc" = "Bir kez öde, hep kullan";
+"pro.monthly" = "Aylık";
+"pro.monthly.desc" = "İstediğin zaman iptal et";
+"pro.bestValue" = "EN AVANTAJLI";
+"pro.restore" = "Satın alımları geri yükle";
+"pro.terms" = "Kullanım koşulları";
+"pro.privacy" = "Gizlilik politikası";
+"pro.loading" = "Yükleniyor…";
+
+"name.scan" = "Tarama";
+"name.photos" = "Fotoğraflar";
+"name.merged" = "Birleştirilmiş";
+"suffix.signed" = "imzalı";
+"suffix.compressed" = "sıkıştırılmış";
+"scanner.unsupported" = "Belge tarayıcı bu cihazda kullanılamıyor.";

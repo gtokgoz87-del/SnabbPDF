@@ -1,0 +1,93 @@
+/* Svenska */
+"app.name" = "SnabbPDF";
+"home.documents" = "Mina dokument";
+"home.empty" = "Inga dokument ännu. Skanna eller importera en PDF för att komma igång.";
+"tool.scan" = "Skanna dokument";
+"tool.photos" = "Bilder till PDF";
+"tool.import" = "Importera PDF";
+"tool.merge" = "Slå ihop PDF:er";
+"pro.button" = "Pro";
+
+"action.organize" = "Sidor";
+"action.sign" = "Signera";
+"action.compress" = "Komprimera";
+"action.toImages" = "Till bilder";
+"action.share" = "Dela";
+"action.cancel" = "Avbryt";
+"action.save" = "Spara";
+"action.done" = "Klar";
+"action.delete" = "Radera";
+"action.ok" = "OK";
+
+"organize.title" = "Sidor";
+"organize.page %lld" = "Sida %lld";
+"organize.hint" = "Tryck på Redigera för att dra sidorna i ny ordning. Svep åt vänster för att radera en sida.";
+"organize.rotateLeft" = "Rotera åt vänster";
+"organize.rotateRight" = "Rotera åt höger";
+"organize.extract" = "Exportera den här sidan";
+
+"editor.title" = "Signera & anteckna";
+"editor.signature" = "Signatur";
+"editor.text" = "Text";
+"editor.highlight" = "Markera";
+"editor.pageOf %lld %lld" = "Sida %1$lld av %2$lld";
+"editor.textPrompt" = "Lägg till text";
+"editor.textPlaceholder" = "t.ex. namn, datum, personnummer";
+"editor.add" = "Lägg till";
+
+"sign.title" = "Din signatur";
+"sign.drawHere" = "Rita din signatur med fingret";
+"sign.clear" = "Rensa";
+"sign.useSaved" = "Använd sparad signatur";
+
+"compress.title" = "Komprimera PDF";
+"compress.original" = "Nuvarande storlek";
+"compress.target" = "Storleksgräns";
+"compress.target.none" = "Välj kvalitet själv";
+"compress.targetFooter" = "Många uppladdningsformulär (t.ex. Försäkringskassan, Skatteverket, jobbansökningar) har en storleksgräns. Välj den så hittar vi bästa kvalitet som ryms.";
+"compress.level" = "Kvalitet";
+"compress.level.low" = "Hög kvalitet";
+"compress.level.low.detail" = "Lätt komprimering, skarp text";
+"compress.level.medium" = "Balanserad";
+"compress.level.medium.detail" = "Rekommenderas för de flesta uppladdningar";
+"compress.level.high" = "Minsta fil";
+"compress.level.high.detail" = "Kraftig komprimering, lägre bildkvalitet";
+"compress.start" = "Komprimera";
+"compress.result" = "Resultat";
+"compress.newSize" = "Ny storlek";
+"compress.reduced %lld" = "%lld %% mindre – sparad i Mina dokument";
+"compress.couldNotReach" = "Kunde inte komma under gränsen – det här är minsta möjliga version.";
+"compress.alreadySmall" = "Filen är redan under gränsen. Du kan ladda upp den som den är.";
+"compress.notSmaller" = "Den här PDF:en är redan väl optimerad – komprimering skulle inte göra den mindre.";
+
+"merge.title" = "Slå ihop PDF:er";
+"merge.hint" = "Tryck på dokumenten i den ordning de ska slås ihop.";
+"merge.action" = "Slå ihop";
+
+"export.format" = "Exportera sidor som bilder";
+"export.jpg" = "JPG (mindre)";
+"export.png" = "PNG (förlustfri)";
+
+"pro.title" = "SnabbPDF Pro";
+"pro.subtitle" = "Allt du behöver för blanketter, avtal och uppladdningar.";
+"pro.feature.compress" = "Komprimera till valfri gräns (1, 2, 5 MB)";
+"pro.feature.sign" = "Signera, lägg till text och markera";
+"pro.feature.merge" = "Slå ihop obegränsat antal PDF:er";
+"pro.feature.images" = "Exportera sidor som JPG/PNG";
+"pro.feature.privacy" = "Allt stannar i din iPhone – inget laddas upp";
+"pro.lifetime" = "Livstid";
+"pro.lifetime.desc" = "Betala en gång, behåll för alltid";
+"pro.monthly" = "Månadsvis";
+"pro.monthly.desc" = "Avsluta när du vill";
+"pro.bestValue" = "BÄST VÄRDE";
+"pro.restore" = "Återställ köp";
+"pro.terms" = "Användarvillkor";
+"pro.privacy" = "Integritetspolicy";
+"pro.loading" = "Laddar…";
+
+"name.scan" = "Skanning";
+"name.photos" = "Bilder";
+"name.merged" = "Sammanslagen";
+"suffix.signed" = "signerad";
+"suffix.compressed" = "komprimerad";
+"scanner.unsupported" = "Dokumentskannern är inte tillgänglig på den här enheten.";
