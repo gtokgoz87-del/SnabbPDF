@@ -51,6 +51,7 @@ struct PaywallView: View {
                     .foregroundStyle(.secondary)
                 }
                 .padding()
+                .padding(.bottom, 24)
             }
             .background(Color(.systemGroupedBackground))
             .toolbar {
