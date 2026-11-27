@@ -36,3 +36,20 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
     scheme:
       storeKitConfiguration: SnabbPDF/Products.storekit
+      testTargets:
+        - SnabbPDFUITests
+  SnabbPDFUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: SnabbPDFUITests
+      - path: SnabbPDF/Products.storekit
+        buildPhase: resources
+    dependencies:
+      - target: SnabbPDF
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: se.example.snabbpdf.uitests
+        TEST_TARGET_NAME: SnabbPDF
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"

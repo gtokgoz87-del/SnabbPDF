@@ -29,18 +29,22 @@ struct DocumentView: View {
                     Button { showOrganize = true } label: {
                         ActionLabel(title: "action.organize", icon: "rectangle.grid.1x2")
                     }
+                    .accessibilityIdentifier("action.organize")
                     Spacer()
                     Button { gated(.sign) { showEditor = true } } label: {
                         ActionLabel(title: "action.sign", icon: "signature", locked: !store.isPro)
                     }
+                    .accessibilityIdentifier("action.sign")
                     Spacer()
                     Button { gated(.compress) { showCompress = true } } label: {
                         ActionLabel(title: "action.compress", icon: "arrow.down.doc", locked: !store.isPro)
                     }
+                    .accessibilityIdentifier("action.compress")
                     Spacer()
                     Button { gated(.toImages) { showImageFormat = true } } label: {
                         ActionLabel(title: "action.toImages", icon: "photo.on.rectangle", locked: !store.isPro)
                     }
+                    .accessibilityIdentifier("action.toImages")
                 }
             }
             .overlay {

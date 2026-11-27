@@ -68,6 +68,7 @@ struct CompressView: View {
                         }
                     }
                     .disabled(working)
+                    .accessibilityIdentifier("compress.start")
                 }
 
                 if let outcome {
@@ -79,6 +80,7 @@ struct CompressView: View {
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("action.done") { dismiss() }
+                        .accessibilityIdentifier("compress.done")
                 }
             }
         }
@@ -91,6 +93,7 @@ struct CompressView: View {
             LabeledContent("compress.newSize", value: newFile.sizeText)
             Text("compress.reduced \(percent)")
                 .foregroundStyle(.green)
+                .accessibilityIdentifier("compress.result")
             if !reached {
                 Text("compress.couldNotReach").foregroundStyle(.orange)
             }

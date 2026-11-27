@@ -39,6 +39,7 @@ struct EditorView: View {
                     Button("action.save", action: save)
                         .bold()
                         .disabled(overlays.isEmpty)
+                        .accessibilityIdentifier("editor.save")
                 }
                 ToolbarItemGroup(placement: .bottomBar) {
                     Button {
@@ -47,6 +48,7 @@ struct EditorView: View {
                     } label: {
                         ActionLabel(title: "editor.signature", icon: "signature")
                     }
+                    .accessibilityIdentifier("editor.signature")
                     Spacer()
                     Button {
                         highlightMode = false
@@ -55,6 +57,7 @@ struct EditorView: View {
                     } label: {
                         ActionLabel(title: "editor.text", icon: "textformat")
                     }
+                    .accessibilityIdentifier("editor.text")
                     Spacer()
                     Button {
                         highlightMode.toggle()
@@ -63,6 +66,7 @@ struct EditorView: View {
                         ActionLabel(title: "editor.highlight", icon: "highlighter")
                             .foregroundStyle(highlightMode ? Color.orange : Color.accentColor)
                     }
+                    .accessibilityIdentifier("editor.highlight")
                 }
             }
             .sheet(isPresented: $showSignaturePad) {
@@ -207,7 +211,7 @@ struct EditorView: View {
         let width = textWidth / size.width
         let height = (fontSize / PDFService.textRatio) / size.height
         let overlay = Overlay(pageIndex: pageIndex, kind: .text(text),
-                              rect: CGRect(x: max(0.02, 0.5 - width / 2), y: 0.45, width: width, height: height))
+                              rect: CGRect(x: max(0.02, 0.5 - width / 2), y: 0.72, width: width, height: height))
         overlays.append(overlay)
         selectedID = overlay.id
     }

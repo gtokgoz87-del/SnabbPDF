@@ -25,6 +25,7 @@ struct HomeView: View {
                         Button(action: startScan) {
                             ToolTile(title: "tool.scan", icon: "doc.viewfinder", color: .blue)
                         }
+                        .accessibilityIdentifier("tool.scan")
                         PhotosPicker(selection: $photoItems, matching: .images) {
                             ToolTile(title: "tool.photos", icon: "photo.on.rectangle.angled", color: .green)
                         }
@@ -36,6 +37,7 @@ struct HomeView: View {
                         } label: {
                             ToolTile(title: "tool.merge", icon: "doc.on.doc", color: .purple, locked: !store.isPro)
                         }
+                        .accessibilityIdentifier("tool.merge")
                     }
                     .buttonStyle(.plain)
                 }
@@ -48,6 +50,7 @@ struct HomeView: View {
                     }
                     ForEach(docs.files) { file in
                         NavigationLink(value: file) { FileRow(file: file) }
+                            .accessibilityIdentifier("file.\(file.name)")
                     }
                     .onDelete { offsets in
                         offsets.map { docs.files[$0] }.forEach(docs.delete)
@@ -64,6 +67,7 @@ struct HomeView: View {
                                 .labelStyle(.titleAndIcon)
                         }
                         .tint(.orange)
+                        .accessibilityIdentifier("pro.button")
                     }
                 }
             }

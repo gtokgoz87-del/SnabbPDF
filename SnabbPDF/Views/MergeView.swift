@@ -32,6 +32,7 @@ struct MergeView: View {
                             .contentShape(Rectangle())
                         }
                         .buttonStyle(.plain)
+                        .accessibilityIdentifier("merge.row")
                     }
                 } header: {
                     Text("merge.hint").textCase(nil)
@@ -42,6 +43,7 @@ struct MergeView: View {
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("action.cancel") { dismiss() }
+                        .accessibilityIdentifier("merge.cancel")
                 }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("merge.action", action: merge)

@@ -57,6 +57,7 @@ struct SignaturePadView: View {
                     .foregroundStyle(.secondary)
 
                 SignatureCanvas(canvas: canvas, isEmpty: $isEmpty)
+                    .accessibilityIdentifier("sign.canvas")
                     .frame(height: 220)
                     .background(Color.white)
                     .clipShape(RoundedRectangle(cornerRadius: 12))
@@ -78,7 +79,9 @@ struct SignaturePadView: View {
                     Button("action.cancel") { dismiss() }
                 }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("action.done", action: finish).disabled(isEmpty)
+                    Button("action.done", action: finish)
+                        .disabled(isEmpty)
+                        .accessibilityIdentifier("sign.done")
                 }
             }
         }
