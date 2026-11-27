@@ -1,0 +1,1666 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project SnabbPDF.xcodeproj -scheme SnabbPDF -destination id=2A3281F2-5CD3-4D3F-856F-6476B1849F84 -derivedDataPath build -resultBundlePath TestResults.xcresult CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/Users/runner/work/SnabbPDF/SnabbPDF/TestResults.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:2A3281F2-5CD3-4D3F-856F-6476B1849F84, OS:18.5, name:iPhone 16 }
+{ platform:iOS Simulator, arch:x86_64, id:2A3281F2-5CD3-4D3F-856F-6476B1849F84, OS:18.5, name:iPhone 16 }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'SnabbPDFUITests' in project 'SnabbPDF'
+        ➜ Explicit dependency on target 'SnabbPDF' in project 'SnabbPDF'
+    Target 'SnabbPDF' in project 'SnabbPDF' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 27ce0d16d3d7f2599869aab67ad0f7cb
+Build description path: /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/XCBuildData/27ce0d16d3d7f2599869aab67ad0f7cb.xcbuilddata
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+    cd /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products
+    cd /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF.xcodeproj
+    builtin-create-build-directory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex
+    cd /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF.xcodeproj
+    builtin-create-build-directory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF.xcodeproj
+    builtin-create-build-directory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF-f674a1ba5ec05ca1918a3c49d7054531-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF.xcodeproj
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF-f674a1ba5ec05ca1918a3c49d7054531-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF.xcodeproj
+    builtin-create-build-directory /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/empty-SnabbPDFUITests.plist (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/empty-SnabbPDFUITests.plist
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.hmap (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyStaticMetadataFileList (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyMetadataFileList (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-project-headers.hmap (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-own-target-headers.hmap (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-generated-files.hmap (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-target-headers.hmap (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-non-framework-target-headers.hmap (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/ProductTypeInfoPlistAdditions.plist (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_const_extract_protocols.json (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftFileList (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftConstValuesFileList (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.LinkFileList (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-OutputFileMap.json (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.hmap (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyStaticMetadataFileList (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyMetadataFileList (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-project-headers.hmap (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-own-target-headers.hmap (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-generated-files.hmap (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-target-headers.hmap (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-non-framework-target-headers.hmap (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-DebugDylibPath-normal-arm64.txt (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-DebugDylibInstallName-normal-arm64.txt (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_const_extract_protocols.json (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftFileList (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftConstValuesFileList (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.LinkFileList (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-OutputFileMap.json (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    write-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-OutputFileMap.json
+
+MkDir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /bin/mkdir -p /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest
+
+MkDir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /bin/mkdir -p /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app
+
+Ld /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/__preview.dylib normal (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -install_name @rpath/SnabbPDF.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_dependency_info.dat -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/__preview.dylib
+
+MkDir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/unthinned (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /bin/mkdir -p /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/thinned (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /bin/mkdir -p /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Assets.xcassets (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Assets.xcassets --compile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier se.example.snabbpdf --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Products.storekit /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Products.storekit (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Products.storekit /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app
+
+CopyStringsFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/tr.lproj/Localizable.strings /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/tr.lproj/Localizable.strings (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/tr.lproj -- /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/tr.lproj/Localizable.strings
+/Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/tr.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'SnabbPDF' from project 'SnabbPDF')
+
+CopyStringsFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/tr.lproj/InfoPlist.strings /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/tr.lproj/InfoPlist.strings (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/tr.lproj -- /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/tr.lproj/InfoPlist.strings
+/Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/tr.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'SnabbPDF' from project 'SnabbPDF')
+
+CopyStringsFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/sv.lproj/Localizable.strings /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/sv.lproj/Localizable.strings (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/sv.lproj -- /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/sv.lproj/Localizable.strings
+/Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/sv.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'SnabbPDF' from project 'SnabbPDF')
+
+CopyStringsFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/sv.lproj/InfoPlist.strings /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/sv.lproj/InfoPlist.strings (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/sv.lproj -- /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/sv.lproj/InfoPlist.strings
+/Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/sv.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'SnabbPDF' from project 'SnabbPDF')
+
+CopyStringsFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/en.lproj/Localizable.strings /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/en.lproj/Localizable.strings (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/en.lproj -- /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/en.lproj/Localizable.strings
+/Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/en.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'SnabbPDF' from project 'SnabbPDF')
+
+CopyStringsFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/en.lproj/InfoPlist.strings /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/en.lproj/InfoPlist.strings (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/en.lproj -- /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/en.lproj/InfoPlist.strings
+/Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Resources/en.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'SnabbPDF' from project 'SnabbPDF')
+
+CompileAssetCatalogVariant thinned /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Assets.xcassets (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Assets.xcassets --compile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone17,3 --filter-for-device-os-version 18.5 --development-region en --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver SnabbPDF normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SnabbPDF -Onone -enforce-exclusivity\=checked @/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-generated-files.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-own-target-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-project-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-Swift.h -working-directory /Users/runner/work/SnabbPDF/SnabbPDF -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ SnabbPDF (in target 'SnabbPDF' from project 'SnabbPDF')
+EmitSwiftModule normal arm64 (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 Compiling\ Components.swift,\ CompressView.swift,\ DocumentStore.swift,\ DocumentView.swift,\ EditorView.swift,\ HomeView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/Components.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/CompressView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Core/DocumentStore.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/DocumentView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/EditorView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/HomeView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/Components.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/CompressView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Core/DocumentStore.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/DocumentView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/EditorView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/HomeView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 Compiling\ SignaturePadView.swift,\ SnabbPDFApp.swift,\ StoreManager.swift,\ UITestSupport.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/SignaturePadView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/App/SnabbPDFApp.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Store/StoreManager.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/App/UITestSupport.swift /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/SignaturePadView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/App/SnabbPDFApp.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Store/StoreManager.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/App/UITestSupport.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+LinkAssetCatalog /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Assets.xcassets (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-linkAssetCatalog --thinned /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app --plist-output /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Assets.car (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for SnabbPDF (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftDriver\ Compilation\ Requirements SnabbPDF normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SnabbPDF -Onone -enforce-exclusivity\=checked @/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-generated-files.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-own-target-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-project-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-Swift.h -working-directory /Users/runner/work/SnabbPDF/SnabbPDF -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Info.plist /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Info.plist (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-infoPlistUtility /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/assetcatalog_generated_info.plist -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Info.plist
+
+SwiftMergeGeneratedHeaders /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/SnabbPDF-Swift.h /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-Swift.h (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-Swift.h -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/SnabbPDF-Swift.h
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftmodule (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftmodule /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftdoc (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftdoc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.abi.json (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.abi.json /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftsourceinfo (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftsourceinfo /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ MergeView.swift,\ OrganizeView.swift,\ PDFService.swift,\ PaywallView.swift,\ ScannerView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/MergeView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/OrganizeView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Core/PDFService.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Store/PaywallView.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/ScannerView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/MergeView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/OrganizeView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Core/PDFService.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Store/PaywallView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Views/ScannerView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling SignaturePadView.swift, SnabbPDFApp.swift, StoreManager.swift, UITestSupport.swift, GeneratedAssetSymbols.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftDriver SnabbPDFUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SnabbPDFUITests -Onone -enforce-exclusivity\=checked @/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-generated-files.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-project-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-Swift.h -working-directory /Users/runner/work/SnabbPDF/SnabbPDF -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ SnabbPDFUITests (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDFUITests/ScreenshotTests.swift (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+<module-includes>:1:9: note: in file included from <module-includes>:1:
+#import "Headers/StoreKitTest.h"
+        ^
+/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks/StoreKitTest.framework/Headers/StoreKitTest.h:14:9: note: in file included from /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks/StoreKitTest.framework/Headers/StoreKitTest.h:14:
+#import <StoreKitTest/SKTestTransaction.h>
+        ^
+
+SwiftCompile normal arm64 Compiling\ ScreenshotTests.swift /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDFUITests/ScreenshotTests.swift (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+SwiftCompile normal arm64 /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDFUITests/ScreenshotTests.swift (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling MergeView.swift, OrganizeView.swift, PDFService.swift, PaywallView.swift, ScannerView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftDriverJobDiscovery normal arm64 Compiling Components.swift, CompressView.swift, DocumentStore.swift, DocumentView.swift, EditorView.swift, HomeView.swift (in target 'SnabbPDF' from project 'SnabbPDF')
+
+SwiftDriver\ Compilation SnabbPDF normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SnabbPDF -Onone -enforce-exclusivity\=checked @/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-generated-files.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-own-target-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-project-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF-Swift.h -working-directory /Users/runner/work/SnabbPDF/SnabbPDF -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF.debug.dylib normal (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.LinkFileList -install_name @rpath/SnabbPDF.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-ExecutorLinkFileList-normal-arm64.txt (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    construct-stub-executor-link-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF.debug.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'SnabbPDF' from project 'SnabbPDF')
+
+Ld /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF normal (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF.debug.dylib -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF
+
+ExtractAppIntentsMetadata (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name SnabbPDF --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.0 --bundle-identifier se.example.snabbpdf --output /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF --dependency-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF_dependency_info.dat --stringsdata-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftFileList --metadata-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/Objects-normal/arm64/SnabbPDF.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-27 08:59:25.871 appintentsmetadataprocessor[5285:20245] Starting appintentsmetadataprocessor export
+2026-11-27 08:59:25.876 appintentsmetadataprocessor[5285:20245] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SnabbPDF.debug.dylib --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Frameworks --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/PlugIns --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/SystemExtensions --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Info.plist --temp-dir-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/ssu --bundle-id se.example.snabbpdf --product-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app --extracted-metadata-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app/Metadata.appintents --metadata-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDF.build/SnabbPDF.DependencyMetadataFileList --archive-ssu-assets
+2026-11-27 08:59:25.961 appintentsnltrainingprocessor[5287:20257] Parsing options for appintentsnltrainingprocessor
+2026-11-27 08:59:25.963 appintentsnltrainingprocessor[5287:20257] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-RegisterExecutionPolicyException /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app
+
+Validate /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-validationUtility /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app (in target 'SnabbPDF' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /usr/bin/touch -c /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDF.app
+
+ProcessInfoPlistFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Info.plist /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/empty-SnabbPDFUITests.plist (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-infoPlistUtility /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/empty-SnabbPDFUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Info.plist
+
+CpResource /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Products.storekit /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Products.storekit (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/SnabbPDF/SnabbPDF/SnabbPDF/Products.storekit /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for SnabbPDFUITests (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+
+SwiftDriver\ Compilation\ Requirements SnabbPDFUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SnabbPDFUITests -Onone -enforce-exclusivity\=checked @/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-generated-files.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-project-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-Swift.h -working-directory /Users/runner/work/SnabbPDF/SnabbPDF -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftmodule (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftmodule /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+SwiftMergeGeneratedHeaders /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources/SnabbPDFUITests-Swift.h /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-Swift.h (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-Swift.h -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources/SnabbPDFUITests-Swift.h
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftdoc (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftdoc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.abi.json (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.abi.json /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftsourceinfo (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftsourceinfo /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling ScreenshotTests.swift (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+
+SwiftDriver\ Compilation SnabbPDFUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SnabbPDFUITests -Onone -enforce-exclusivity\=checked @/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/SnabbPDF/SnabbPDF/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-generated-files.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests-project-headers.hmap -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests-Swift.h -working-directory /Users/runner/work/SnabbPDF/SnabbPDF -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/SnabbPDFUITests normal (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -bundle -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.swiftmodule -framework XCTest -lXCTestSwiftSupport -o /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/SnabbPDFUITests
+
+CopySwiftLibs /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/SnabbPDFUITests --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Frameworks --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/PlugIns --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name SnabbPDFUITests --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.0 --bundle-identifier se.example.snabbpdf.uitests --output /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/SnabbPDFUITests --dependency-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests_dependency_info.dat --stringsdata-file /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftFileList --metadata-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/Objects-normal/arm64/SnabbPDFUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-27 08:59:27.334 appintentsmetadataprocessor[5298:20333] Starting appintentsmetadataprocessor export
+2026-11-27 08:59:27.335 appintentsmetadataprocessor[5298:20333] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Info.plist --temp-dir-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/ssu --bundle-id se.example.snabbpdf.uitests --product-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest --extracted-metadata-path /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Intermediates.noindex/SnabbPDF.build/Debug-iphonesimulator/SnabbPDFUITests.build/SnabbPDFUITests.DependencyMetadataFileList --archive-ssu-assets
+2026-11-27 08:59:27.360 appintentsnltrainingprocessor[5299:20334] Parsing options for appintentsnltrainingprocessor
+2026-11-27 08:59:27.361 appintentsnltrainingprocessor[5299:20334] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /bin/mkdir -p /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app
+
+CopyAndPreserveArchs /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/SnabbPDFUITests-Runner (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/SnabbPDFUITests-Runner -extract arm64
+
+CopyPlistFile /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Info.plist /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME SnabbPDFUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER se.example.snabbpdf.uitests.xctrunner --macro-expansion TESTPRODUCTNAME SnabbPDFUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER se.example.snabbpdf.uitests --copy-value UIDeviceFamily /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest/Info.plist --outdir /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app -- /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PkgInfo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    builtin-RegisterExecutionPolicyException /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest
+
+Touch /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest (in target 'SnabbPDFUITests' from project 'SnabbPDF')
+    cd /Users/runner/work/SnabbPDF/SnabbPDF
+    /usr/bin/touch -c /Users/runner/work/SnabbPDF/SnabbPDF/build/Build/Products/Debug-iphonesimulator/SnabbPDFUITests-Runner.app/PlugIns/SnabbPDFUITests.xctest
+
+2026-11-27 08:59:44.369625+0000 SnabbPDFUITests-Runner[6247:22813] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-27 08:59:48.561.
+Test Suite 'SnabbPDFUITests.xctest' started at 2026-11-27 08:59:48.562.
+Test Suite 'ScreenshotTests' started at 2026-11-27 08:59:48.562.
+Test Case '-[SnabbPDFUITests.ScreenshotTests test1Swedish]' started.
+    t =     0.00s Start Test at 2026-11-27 08:59:48.563
+    t =     0.34s Set Up
+    t =     0.70s Open se.example.snabbpdf
+    t =     0.70s     Launch se.example.snabbpdf
+    t =     4.45s         Setting up automation session
+    t =     6.03s         Wait for se.example.snabbpdf to idle
+    t =     7.77s Waiting 30.0s for "tool.scan" Any to exist
+    t =     8.80s     Checking `Expect predicate `existsNoRetry == 1` for object "tool.scan" Any`
+    t =     8.80s         Checking existence of `"tool.scan" Any`
+    t =    10.42s Added attachment named 'sv-01-home'
+    t =    10.42s Waiting 8.0s for "pro.button" Any to exist
+    t =    11.47s     Checking `Expect predicate `existsNoRetry == 1` for object "pro.button" Any`
+    t =    11.47s         Checking existence of `"pro.button" Any`
+    t =    11.53s Tap "pro.button" Any
+    t =    11.53s     Wait for se.example.snabbpdf to idle
+    t =    11.53s     Find the "pro.button" Any
+    t =    11.60s     Check for interrupting elements affecting "pro.button" Button
+    t =    11.71s     Synthesize event
+    t =    12.16s     Wait for se.example.snabbpdf to idle
+    t =    16.28s Added attachment named 'sv-02-paywall'
+    t =    16.28s Waiting 8.0s for "paywall.close" Any to exist
+    t =    17.29s     Checking `Expect predicate `existsNoRetry == 1` for object "paywall.close" Any`
+    t =    17.29s         Checking existence of `"paywall.close" Any`
+    t =    17.39s Tap "paywall.close" Any
+    t =    17.39s     Wait for se.example.snabbpdf to idle
+    t =    17.39s     Find the "paywall.close" Any
+    t =    17.54s     Check for interrupting elements affecting "paywall.close" Other
+    t =    17.64s     Synthesize event
+    t =    17.94s     Wait for se.example.snabbpdf to idle
+    t =    19.30s Waiting 8.0s for "tool.merge" Any to exist
+    t =    20.31s     Checking `Expect predicate `existsNoRetry == 1` for object "tool.merge" Any`
+    t =    20.31s         Checking existence of `"tool.merge" Any`
+    t =    20.42s Tap "tool.merge" Any
+    t =    20.42s     Wait for se.example.snabbpdf to idle
+    t =    20.43s     Find the "tool.merge" Any
+    t =    20.54s     Check for interrupting elements affecting "tool.merge" Button
+    t =    20.61s     Synthesize event
+    t =    20.90s     Wait for se.example.snabbpdf to idle
+    t =    21.35s Waiting 5.0s for "merge.row" Any to exist
+    t =    22.37s     Checking `Expect predicate `existsNoRetry == 1` for object "merge.row" Any`
+    t =    22.37s         Checking existence of `"merge.row" Any`
+    t =    22.67s Tap "merge.row" Any
+    t =    22.67s     Wait for se.example.snabbpdf to idle
+    t =    22.67s     Find the "merge.row" Any
+    t =    22.73s     Check for interrupting elements affecting "merge.row" Button
+    t =    22.78s     Synthesize event
+    t =    23.07s     Wait for se.example.snabbpdf to idle
+    t =    23.07s Get number of matches for: Elements matching predicate '"merge.row" IN identifiers'
+    t =    23.12s Tap "merge.row" Any
+    t =    23.12s     Wait for se.example.snabbpdf to idle
+    t =    23.12s     Find the "merge.row" Any
+    t =    23.17s     Check for interrupting elements affecting "merge.row" Button
+    t =    23.22s     Synthesize event
+    t =    23.50s     Wait for se.example.snabbpdf to idle
+    t =    24.58s Added attachment named 'sv-03-merge'
+    t =    24.58s Waiting 8.0s for "merge.cancel" Any to exist
+    t =    25.60s     Checking `Expect predicate `existsNoRetry == 1` for object "merge.cancel" Any`
+    t =    25.60s         Checking existence of `"merge.cancel" Any`
+    t =    25.68s Tap "merge.cancel" Any
+    t =    25.68s     Wait for se.example.snabbpdf to idle
+    t =    25.68s     Find the "merge.cancel" Any
+    t =    25.73s     Check for interrupting elements affecting "merge.cancel" Other
+    t =    25.79s     Synthesize event
+    t =    26.09s     Wait for se.example.snabbpdf to idle
+    t =    27.47s Waiting 8.0s for "file.Läkarintyg" Any to exist
+    t =    28.50s     Checking `Expect predicate `existsNoRetry == 1` for object "file.Läkarintyg" Any`
+    t =    28.50s         Checking existence of `"file.Läkarintyg" Any`
+    t =    28.60s Tap "file.Läkarintyg" Any
+    t =    28.60s     Wait for se.example.snabbpdf to idle
+    t =    28.60s     Find the "file.Läkarintyg" Any
+    t =    28.73s     Check for interrupting elements affecting "file.Läkarintyg" Button
+    t =    28.78s     Synthesize event
+    t =    29.06s     Wait for se.example.snabbpdf to idle
+    t =    31.40s Added attachment named 'sv-04-document'
+    t =    31.40s Waiting 8.0s for "action.compress" Any to exist
+    t =    32.43s     Checking `Expect predicate `existsNoRetry == 1` for object "action.compress" Any`
+    t =    32.43s         Checking existence of `"action.compress" Any`
+    t =    32.50s Tap "action.compress" Any
+    t =    32.50s     Wait for se.example.snabbpdf to idle
+    t =    32.51s     Find the "action.compress" Any
+    t =    32.59s     Check for interrupting elements affecting "action.compress" Other
+    t =    32.65s     Synthesize event
+    t =    32.96s     Wait for se.example.snabbpdf to idle
+    t =    33.44s Waiting 5.0s for "compress.start" Any to exist
+    t =    34.46s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.start" Any`
+    t =    34.46s         Checking existence of `"compress.start" Any`
+    t =    34.76s Tap "compress.start" Any
+    t =    34.76s     Wait for se.example.snabbpdf to idle
+    t =    34.77s     Find the "compress.start" Any
+    t =    35.15s     Check for interrupting elements affecting "compress.start" Button
+    t =    35.23s     Synthesize event
+    t =    35.53s     Wait for se.example.snabbpdf to idle
+    t =    35.64s Waiting 120.0s for "compress.result" Any to exist
+    t =    36.69s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.result" Any`
+    t =    36.69s         Checking existence of `"compress.result" Any`
+    t =    38.06s Added attachment named 'sv-05-compress'
+    t =    38.06s Waiting 8.0s for "compress.done" Any to exist
+    t =    39.07s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.done" Any`
+    t =    39.07s         Checking existence of `"compress.done" Any`
+    t =    39.15s Tap "compress.done" Any
+    t =    39.15s     Wait for se.example.snabbpdf to idle
+    t =    39.15s     Find the "compress.done" Any
+    t =    39.23s     Check for interrupting elements affecting "compress.done" Other
+    t =    39.29s     Synthesize event
+    t =    39.64s     Wait for se.example.snabbpdf to idle
+    t =    41.02s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    42.03s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    42.03s         Checking existence of `Button (Element at index 0)`
+    t =    42.06s Tap Button (Element at index 0)
+    t =    42.06s     Wait for se.example.snabbpdf to idle
+    t =    42.06s     Find the Button (Element at index 0)
+    t =    42.08s     Check for interrupting elements affecting "SnabbPDF" Button
+    t =    42.11s     Synthesize event
+    t =    42.41s     Wait for se.example.snabbpdf to idle
+    t =    42.78s Waiting 8.0s for "file.Hyresavtal" Any to exist
+    t =    43.80s     Checking `Expect predicate `existsNoRetry == 1` for object "file.Hyresavtal" Any`
+    t =    43.80s         Checking existence of `"file.Hyresavtal" Any`
+    t =    43.97s Tap "file.Hyresavtal" Any
+    t =    43.97s     Wait for se.example.snabbpdf to idle
+    t =    43.98s     Find the "file.Hyresavtal" Any
+    t =    44.15s     Check for interrupting elements affecting "file.Hyresavtal" Button
+    t =    44.21s     Synthesize event
+    t =    44.51s     Wait for se.example.snabbpdf to idle
+    t =    46.92s Waiting 8.0s for "action.organize" Any to exist
+    t =    47.97s     Checking `Expect predicate `existsNoRetry == 1` for object "action.organize" Any`
+    t =    47.97s         Checking existence of `"action.organize" Any`
+    t =    48.06s Tap "action.organize" Any
+    t =    48.06s     Wait for se.example.snabbpdf to idle
+    t =    48.06s     Find the "action.organize" Any
+    t =    48.12s     Check for interrupting elements affecting "action.organize" Other
+    t =    48.18s     Synthesize event
+    t =    48.48s     Wait for se.example.snabbpdf to idle
+    t =    50.97s Added attachment named 'sv-06-pages'
+    t =    50.98s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    52.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    52.00s         Checking existence of `Button (Element at index 0)`
+    t =    52.05s Tap Button (Element at index 0)
+    t =    52.05s     Wait for se.example.snabbpdf to idle
+    t =    52.05s     Find the Button (Element at index 0)
+    t =    52.07s     Check for interrupting elements affecting "Hyresavtal" Button
+    t =    52.11s     Synthesize event
+    t =    52.39s     Wait for se.example.snabbpdf to idle
+    t =    53.75s Waiting 8.0s for "action.sign" Any to exist
+    t =    54.76s     Checking `Expect predicate `existsNoRetry == 1` for object "action.sign" Any`
+    t =    54.76s         Checking existence of `"action.sign" Any`
+    t =    54.84s Tap "action.sign" Any
+    t =    54.84s     Wait for se.example.snabbpdf to idle
+    t =    54.84s     Find the "action.sign" Any
+    t =    54.90s     Check for interrupting elements affecting "action.sign" Other
+    t =    54.94s     Synthesize event
+    t =    55.25s     Wait for se.example.snabbpdf to idle
+    t =    55.66s Waiting 10.0s for "editor.signature" Any to exist
+    t =    56.67s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.signature" Any`
+    t =    56.67s         Checking existence of `"editor.signature" Any`
+    t =    57.82s Waiting 8.0s for "editor.signature" Any to exist
+    t =    58.84s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.signature" Any`
+    t =    58.84s         Checking existence of `"editor.signature" Any`
+    t =    59.05s Tap "editor.signature" Any
+    t =    59.05s     Wait for se.example.snabbpdf to idle
+    t =    59.05s     Find the "editor.signature" Any
+    t =    59.23s     Check for interrupting elements affecting "editor.signature" Other
+    t =    59.29s     Synthesize event
+    t =    59.62s     Wait for se.example.snabbpdf to idle
+    t =    60.06s Waiting 5.0s for "sign.canvas" Any to exist
+    t =    61.07s     Checking `Expect predicate `existsNoRetry == 1` for object "sign.canvas" Any`
+    t =    61.07s         Checking existence of `"sign.canvas" Any`
+    t =    61.36s Press "sign.canvas" Any[0.10, 0.62] for 0.1 seconds, then drag to "sign.canvas" Any[0.16, 0.28] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    61.36s     Wait for se.example.snabbpdf to idle
+    t =    61.37s     Find the "sign.canvas" Any
+    t =    61.63s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    61.68s     Synthesize event
+    t =    61.68s         Find the "sign.canvas" ScrollView
+    t =    61.93s         Find the "sign.canvas" ScrollView
+    t =    62.16s         Find the "sign.canvas" ScrollView
+    t =    62.44s         Find the "sign.canvas" ScrollView
+    t =    62.66s         Find the "sign.canvas" ScrollView
+    t =    63.34s     Wait for se.example.snabbpdf to idle
+    t =    63.34s Press "sign.canvas" ScrollView[0.16, 0.28] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.22, 0.70] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    63.34s     Wait for se.example.snabbpdf to idle
+    t =    63.35s     Find the "sign.canvas" ScrollView
+    t =    63.68s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    63.74s     Synthesize event
+    t =    63.74s         Find the "sign.canvas" ScrollView
+    t =    63.97s         Find the "sign.canvas" ScrollView
+    t =    64.22s         Find the "sign.canvas" ScrollView
+    t =    64.80s         Find the "sign.canvas" ScrollView
+    t =    65.01s         Find the "sign.canvas" ScrollView
+    t =    65.75s     Wait for se.example.snabbpdf to idle
+    t =    65.76s Press "sign.canvas" ScrollView[0.22, 0.70] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.30, 0.40] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    65.76s     Wait for se.example.snabbpdf to idle
+    t =    65.76s     Find the "sign.canvas" ScrollView
+    t =    65.93s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    65.98s     Synthesize event
+    t =    65.98s         Find the "sign.canvas" ScrollView
+    t =    66.18s         Find the "sign.canvas" ScrollView
+    t =    66.38s         Find the "sign.canvas" ScrollView
+    t =    66.57s         Find the "sign.canvas" ScrollView
+    t =    66.76s         Find the "sign.canvas" ScrollView
+    t =    67.42s     Wait for se.example.snabbpdf to idle
+    t =    67.42s Press "sign.canvas" ScrollView[0.30, 0.40] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.36, 0.62] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    67.42s     Wait for se.example.snabbpdf to idle
+    t =    67.43s     Find the "sign.canvas" ScrollView
+    t =    67.60s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    67.65s     Synthesize event
+    t =    67.65s         Find the "sign.canvas" ScrollView
+    t =    67.82s         Find the "sign.canvas" ScrollView
+    t =    68.02s         Find the "sign.canvas" ScrollView
+    t =    68.20s         Find the "sign.canvas" ScrollView
+    t =    68.41s         Find the "sign.canvas" ScrollView
+    t =    69.03s     Wait for se.example.snabbpdf to idle
+    t =    69.03s Press "sign.canvas" ScrollView[0.36, 0.62] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.44, 0.34] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    69.03s     Wait for se.example.snabbpdf to idle
+    t =    69.03s     Find the "sign.canvas" ScrollView
+    t =    69.22s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    69.28s     Synthesize event
+    t =    69.28s         Find the "sign.canvas" ScrollView
+    t =    69.45s         Find the "sign.canvas" ScrollView
+    t =    69.67s         Find the "sign.canvas" ScrollView
+    t =    69.92s         Find the "sign.canvas" ScrollView
+    t =    70.15s         Find the "sign.canvas" ScrollView
+    t =    70.86s     Wait for se.example.snabbpdf to idle
+    t =    70.86s Press "sign.canvas" ScrollView[0.44, 0.34] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.50, 0.66] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    70.87s     Wait for se.example.snabbpdf to idle
+    t =    70.88s     Find the "sign.canvas" ScrollView
+    t =    71.14s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    71.19s     Synthesize event
+    t =    71.19s         Find the "sign.canvas" ScrollView
+    t =    71.37s         Find the "sign.canvas" ScrollView
+    t =    71.60s         Find the "sign.canvas" ScrollView
+    t =    71.86s         Find the "sign.canvas" ScrollView
+    t =    72.14s         Find the "sign.canvas" ScrollView
+    t =    72.86s     Wait for se.example.snabbpdf to idle
+    t =    72.86s Press "sign.canvas" ScrollView[0.50, 0.66] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.58, 0.30] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    72.86s     Wait for se.example.snabbpdf to idle
+    t =    72.88s     Find the "sign.canvas" ScrollView
+    t =    73.13s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    73.20s     Synthesize event
+    t =    73.20s         Find the "sign.canvas" ScrollView
+    t =    73.50s         Find the "sign.canvas" ScrollView
+    t =    73.84s         Find the "sign.canvas" ScrollView
+    t =    74.12s         Find the "sign.canvas" ScrollView
+    t =    74.42s         Find the "sign.canvas" ScrollView
+    t =    75.16s     Wait for se.example.snabbpdf to idle
+    t =    75.17s Press "sign.canvas" ScrollView[0.58, 0.30] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.64, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    75.17s     Wait for se.example.snabbpdf to idle
+    t =    75.17s     Find the "sign.canvas" ScrollView
+    t =    75.55s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    75.62s     Synthesize event
+    t =    75.62s         Find the "sign.canvas" ScrollView
+    t =    75.89s         Find the "sign.canvas" ScrollView
+    t =    76.22s         Find the "sign.canvas" ScrollView
+    t =    76.49s         Find the "sign.canvas" ScrollView
+    t =    76.73s         Find the "sign.canvas" ScrollView
+    t =    77.40s     Wait for se.example.snabbpdf to idle
+    t =    77.41s Press "sign.canvas" ScrollView[0.64, 0.60] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.74, 0.42] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    77.41s     Wait for se.example.snabbpdf to idle
+    t =    77.44s     Find the "sign.canvas" ScrollView
+    t =    77.76s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    77.82s     Synthesize event
+    t =    77.82s         Find the "sign.canvas" ScrollView
+    t =    78.14s         Find the "sign.canvas" ScrollView
+    t =    78.56s         Find the "sign.canvas" ScrollView
+    t =    78.91s         Find the "sign.canvas" ScrollView
+    t =    79.24s         Find the "sign.canvas" ScrollView
+    t =    80.05s     Wait for se.example.snabbpdf to idle
+    t =    80.05s Press "sign.canvas" ScrollView[0.74, 0.42] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.90, 0.50] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    80.05s     Wait for se.example.snabbpdf to idle
+    t =    80.06s     Find the "sign.canvas" ScrollView
+    t =    80.27s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    80.36s     Synthesize event
+    t =    80.36s         Find the "sign.canvas" ScrollView
+    t =    80.62s         Find the "sign.canvas" ScrollView
+    t =    80.83s         Find the "sign.canvas" ScrollView
+    t =    81.14s         Find the "sign.canvas" ScrollView
+    t =    81.43s         Find the "sign.canvas" ScrollView
+    t =    82.06s     Wait for se.example.snabbpdf to idle
+    t =    83.15s Added attachment named 'sv-07-signature-pad'
+    t =    83.15s Waiting 8.0s for "sign.done" Any to exist
+    t =    84.18s     Checking `Expect predicate `existsNoRetry == 1` for object "sign.done" Any`
+    t =    84.19s         Checking existence of `"sign.done" Any`
+    t =    84.29s Tap "sign.done" Any
+    t =    84.29s     Wait for se.example.snabbpdf to idle
+    t =    84.29s     Find the "sign.done" Any
+    t =    84.41s     Check for interrupting elements affecting "sign.done" Other
+    t =    84.47s     Synthesize event
+    t =    84.77s     Wait for se.example.snabbpdf to idle
+    t =    86.23s Waiting 8.0s for "editor.text" Any to exist
+    t =    87.27s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.text" Any`
+    t =    87.27s         Checking existence of `"editor.text" Any`
+    t =    87.37s Tap "editor.text" Any
+    t =    87.37s     Wait for se.example.snabbpdf to idle
+    t =    87.37s     Find the "editor.text" Any
+    t =    87.48s     Check for interrupting elements affecting "editor.text" Other
+    t =    87.52s     Synthesize event
+    t =    87.80s     Wait for se.example.snabbpdf to idle
+    t =    88.52s Waiting 5.0s for TextField (First Match) to exist
+    t =    89.54s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    89.54s         Checking existence of `TextField (First Match)`
+    t =    90.99s Tap TextField (First Match)
+    t =    91.00s     Wait for se.example.snabbpdf to idle
+    t =    91.03s     Find the TextField (First Match)
+    t =    91.15s     Check for interrupting elements affecting "t.ex. namn, datum, personnummer" TextField
+    t =    91.25s     Synthesize event
+    t =    91.55s     Wait for se.example.snabbpdf to idle
+    t =    91.55s Type 'Anna Svensson, 202...' into "t.ex. namn, datum, personnummer" TextField
+    t =    91.55s     Wait for se.example.snabbpdf to idle
+    t =    91.56s     Find the "t.ex. namn, datum, personnummer" TextField
+    t =    91.77s     Check for interrupting elements affecting "t.ex. namn, datum, personnummer" TextField
+    t =    91.86s     Synthesize event
+    t =    92.49s     Wait for se.example.snabbpdf to idle
+    t =    92.49s Checking existence of `"Lägg till" Button`
+    t =    92.54s Tap "Lägg till" Button
+    t =    92.54s     Wait for se.example.snabbpdf to idle
+    t =    92.55s     Find the "Lägg till" Button
+    t =    92.60s     Check for interrupting elements affecting "Lägg till" Button
+    t =    92.68s     Synthesize event
+    t =    92.99s     Wait for se.example.snabbpdf to idle
+    t =    94.38s Waiting 8.0s for "editor.highlight" Any to exist
+    t =    95.40s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.highlight" Any`
+    t =    95.40s         Checking existence of `"editor.highlight" Any`
+    t =    95.82s Tap "editor.highlight" Any
+    t =    95.82s     Wait for se.example.snabbpdf to idle
+    t =    95.82s     Find the "editor.highlight" Any
+    t =    96.00s     Check for interrupting elements affecting "editor.highlight" Other
+    t =    96.04s     Synthesize event
+    t =    96.33s     Wait for se.example.snabbpdf to idle
+    t =    96.33s Press Window (First Match)[0.16, 0.26] for 0.1 seconds, then drag to Window (First Match)[0.78, 0.28] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    96.33s     Wait for se.example.snabbpdf to idle
+    t =    96.33s     Find the Window (First Match)
+    t =    96.34s     Check for interrupting elements affecting Window
+    t =    96.38s     Synthesize event
+    t =    96.38s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    96.39s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    96.43s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    96.44s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    96.45s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    97.29s     Wait for se.example.snabbpdf to idle
+    t =    98.40s Added attachment named 'sv-08-sign'
+    t =    98.40s Waiting 8.0s for "editor.save" Any to exist
+    t =    99.43s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.save" Any`
+    t =    99.43s         Checking existence of `"editor.save" Any`
+    t =    99.49s Tap "editor.save" Any
+    t =    99.49s     Wait for se.example.snabbpdf to idle
+    t =    99.50s     Find the "editor.save" Any
+    t =    99.54s     Check for interrupting elements affecting "editor.save" Other
+    t =    99.57s     Synthesize event
+    t =    99.87s     Wait for se.example.snabbpdf to idle
+    t =   102.26s Waiting 5.0s for Button (Element at index 0) to exist
+    t =   103.27s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =   103.27s         Checking existence of `Button (Element at index 0)`
+    t =   103.29s Tap Button (Element at index 0)
+    t =   103.29s     Wait for se.example.snabbpdf to idle
+    t =   103.29s     Find the Button (Element at index 0)
+    t =   103.31s     Check for interrupting elements affecting "SnabbPDF" Button
+    t =   103.33s     Synthesize event
+    t =   103.63s     Wait for se.example.snabbpdf to idle
+    t =   105.08s Added attachment named 'sv-09-home-after'
+    t =   105.08s Terminate se.example.snabbpdf:6910
+    t =   106.12s Tear Down
+Test Case '-[SnabbPDFUITests.ScreenshotTests test1Swedish]' passed (106.195 seconds).
+Test Case '-[SnabbPDFUITests.ScreenshotTests test2Turkish]' started.
+    t =     0.00s Start Test at 2026-11-27 09:01:34.759
+    t =     0.05s Set Up
+    t =     0.09s Open se.example.snabbpdf
+    t =     0.09s     Launch se.example.snabbpdf
+    t =     0.49s         Setting up automation session
+    t =     2.86s         Wait for se.example.snabbpdf to idle
+    t =     4.30s Waiting 30.0s for "tool.scan" Any to exist
+    t =     5.34s     Checking `Expect predicate `existsNoRetry == 1` for object "tool.scan" Any`
+    t =     5.34s         Checking existence of `"tool.scan" Any`
+    t =     6.58s Added attachment named 'tr-01-home'
+    t =     6.58s Waiting 8.0s for "pro.button" Any to exist
+    t =     7.62s     Checking `Expect predicate `existsNoRetry == 1` for object "pro.button" Any`
+    t =     7.63s         Checking existence of `"pro.button" Any`
+    t =     7.65s Tap "pro.button" Any
+    t =     7.65s     Wait for se.example.snabbpdf to idle
+    t =     7.65s     Find the "pro.button" Any
+    t =     7.67s     Check for interrupting elements affecting "pro.button" Button
+    t =     7.73s     Synthesize event
+    t =     8.03s     Wait for se.example.snabbpdf to idle
+    t =    12.16s Added attachment named 'tr-02-paywall'
+    t =    12.16s Waiting 8.0s for "paywall.close" Any to exist
+    t =    13.21s     Checking `Expect predicate `existsNoRetry == 1` for object "paywall.close" Any`
+    t =    13.21s         Checking existence of `"paywall.close" Any`
+    t =    13.27s Tap "paywall.close" Any
+    t =    13.27s     Wait for se.example.snabbpdf to idle
+    t =    13.28s     Find the "paywall.close" Any
+    t =    13.32s     Check for interrupting elements affecting "paywall.close" Other
+    t =    13.39s     Synthesize event
+    t =    13.69s     Wait for se.example.snabbpdf to idle
+    t =    15.05s Waiting 8.0s for "tool.merge" Any to exist
+    t =    16.07s     Checking `Expect predicate `existsNoRetry == 1` for object "tool.merge" Any`
+    t =    16.08s         Checking existence of `"tool.merge" Any`
+    t =    16.22s Tap "tool.merge" Any
+    t =    16.22s     Wait for se.example.snabbpdf to idle
+    t =    16.23s     Find the "tool.merge" Any
+    t =    16.32s     Check for interrupting elements affecting "tool.merge" Button
+    t =    16.37s     Synthesize event
+    t =    16.67s     Wait for se.example.snabbpdf to idle
+    t =    17.12s Waiting 5.0s for "merge.row" Any to exist
+    t =    18.17s     Checking `Expect predicate `existsNoRetry == 1` for object "merge.row" Any`
+    t =    18.17s         Checking existence of `"merge.row" Any`
+    t =    18.43s Tap "merge.row" Any
+    t =    18.43s     Wait for se.example.snabbpdf to idle
+    t =    18.43s     Find the "merge.row" Any
+    t =    18.47s     Check for interrupting elements affecting "merge.row" Button
+    t =    18.51s     Synthesize event
+    t =    18.81s     Wait for se.example.snabbpdf to idle
+    t =    18.81s Get number of matches for: Elements matching predicate '"merge.row" IN identifiers'
+    t =    18.85s Tap "merge.row" Any
+    t =    18.85s     Wait for se.example.snabbpdf to idle
+    t =    18.85s     Find the "merge.row" Any
+    t =    18.90s     Check for interrupting elements affecting "merge.row" Button
+    t =    18.93s     Synthesize event
+    t =    19.22s     Wait for se.example.snabbpdf to idle
+    t =    20.30s Added attachment named 'tr-03-merge'
+    t =    20.30s Waiting 8.0s for "merge.cancel" Any to exist
+    t =    21.32s     Checking `Expect predicate `existsNoRetry == 1` for object "merge.cancel" Any`
+    t =    21.32s         Checking existence of `"merge.cancel" Any`
+    t =    21.37s Tap "merge.cancel" Any
+    t =    21.37s     Wait for se.example.snabbpdf to idle
+    t =    21.37s     Find the "merge.cancel" Any
+    t =    21.42s     Check for interrupting elements affecting "merge.cancel" Other
+    t =    21.49s     Synthesize event
+    t =    21.78s     Wait for se.example.snabbpdf to idle
+    t =    23.17s Waiting 8.0s for "file.Doktor raporu" Any to exist
+    t =    24.22s     Checking `Expect predicate `existsNoRetry == 1` for object "file.Doktor raporu" Any`
+    t =    24.22s         Checking existence of `"file.Doktor raporu" Any`
+    t =    24.29s Tap "file.Doktor raporu" Any
+    t =    24.29s     Wait for se.example.snabbpdf to idle
+    t =    24.30s     Find the "file.Doktor raporu" Any
+    t =    24.39s     Check for interrupting elements affecting "file.Doktor raporu" Button
+    t =    24.43s     Synthesize event
+    t =    24.72s     Wait for se.example.snabbpdf to idle
+    t =    27.01s Added attachment named 'tr-04-document'
+    t =    27.01s Waiting 8.0s for "action.compress" Any to exist
+    t =    28.02s     Checking `Expect predicate `existsNoRetry == 1` for object "action.compress" Any`
+    t =    28.03s         Checking existence of `"action.compress" Any`
+    t =    28.08s Tap "action.compress" Any
+    t =    28.08s     Wait for se.example.snabbpdf to idle
+    t =    28.09s     Find the "action.compress" Any
+    t =    28.14s     Check for interrupting elements affecting "action.compress" Other
+    t =    28.19s     Synthesize event
+    t =    28.48s     Wait for se.example.snabbpdf to idle
+    t =    28.49s Waiting 5.0s for "compress.start" Any to exist
+    t =    29.52s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.start" Any`
+    t =    29.53s         Checking existence of `"compress.start" Any`
+    t =    29.77s Tap "compress.start" Any
+    t =    29.77s     Wait for se.example.snabbpdf to idle
+    t =    29.77s     Find the "compress.start" Any
+    t =    29.96s     Check for interrupting elements affecting "compress.start" Button
+    t =    30.01s     Synthesize event
+    t =    30.30s     Wait for se.example.snabbpdf to idle
+    t =    30.43s Waiting 120.0s for "compress.result" Any to exist
+    t =    31.47s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.result" Any`
+    t =    31.48s         Checking existence of `"compress.result" Any`
+    t =    32.86s Added attachment named 'tr-05-compress'
+    t =    32.86s Waiting 8.0s for "compress.done" Any to exist
+    t =    33.90s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.done" Any`
+    t =    33.90s         Checking existence of `"compress.done" Any`
+    t =    33.95s Tap "compress.done" Any
+    t =    33.95s     Wait for se.example.snabbpdf to idle
+    t =    33.96s     Find the "compress.done" Any
+    t =    34.01s     Check for interrupting elements affecting "compress.done" Other
+    t =    34.07s     Synthesize event
+    t =    34.40s     Wait for se.example.snabbpdf to idle
+    t =    35.77s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    36.80s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    36.80s         Checking existence of `Button (Element at index 0)`
+    t =    36.81s Tap Button (Element at index 0)
+    t =    36.81s     Wait for se.example.snabbpdf to idle
+    t =    36.82s     Find the Button (Element at index 0)
+    t =    36.83s     Check for interrupting elements affecting "SnabbPDF" Button
+    t =    36.86s     Synthesize event
+    t =    37.16s     Wait for se.example.snabbpdf to idle
+    t =    37.51s Waiting 8.0s for "file.Kira sözleşmesi" Any to exist
+    t =    38.53s     Checking `Expect predicate `existsNoRetry == 1` for object "file.Kira sözleşmesi" Any`
+    t =    38.54s         Checking existence of `"file.Kira sözleşmesi" Any`
+    t =    38.64s Tap "file.Kira sözleşmesi" Any
+    t =    38.64s     Wait for se.example.snabbpdf to idle
+    t =    38.65s     Find the "file.Kira sözleşmesi" Any
+    t =    38.80s     Check for interrupting elements affecting "file.Kira sözleşmesi" Button
+    t =    38.86s     Synthesize event
+    t =    39.15s     Wait for se.example.snabbpdf to idle
+    t =    41.56s Waiting 8.0s for "action.organize" Any to exist
+    t =    42.57s     Checking `Expect predicate `existsNoRetry == 1` for object "action.organize" Any`
+    t =    42.57s         Checking existence of `"action.organize" Any`
+    t =    42.61s Tap "action.organize" Any
+    t =    42.61s     Wait for se.example.snabbpdf to idle
+    t =    42.61s     Find the "action.organize" Any
+    t =    42.67s     Check for interrupting elements affecting "action.organize" Other
+    t =    42.70s     Synthesize event
+    t =    42.99s     Wait for se.example.snabbpdf to idle
+    t =    45.49s Added attachment named 'tr-06-pages'
+    t =    45.49s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    46.56s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    46.56s         Checking existence of `Button (Element at index 0)`
+    t =    46.60s Tap Button (Element at index 0)
+    t =    46.60s     Wait for se.example.snabbpdf to idle
+    t =    46.60s     Find the Button (Element at index 0)
+    t =    46.63s     Check for interrupting elements affecting "Kira sözleşmesi" Button
+    t =    46.65s     Synthesize event
+    t =    46.94s     Wait for se.example.snabbpdf to idle
+    t =    48.29s Waiting 8.0s for "action.sign" Any to exist
+    t =    49.29s     Checking `Expect predicate `existsNoRetry == 1` for object "action.sign" Any`
+    t =    49.29s         Checking existence of `"action.sign" Any`
+    t =    49.35s Tap "action.sign" Any
+    t =    49.35s     Wait for se.example.snabbpdf to idle
+    t =    49.35s     Find the "action.sign" Any
+    t =    49.40s     Check for interrupting elements affecting "action.sign" Other
+    t =    49.43s     Synthesize event
+    t =    49.72s     Wait for se.example.snabbpdf to idle
+    t =    50.18s Waiting 10.0s for "editor.signature" Any to exist
+    t =    51.18s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.signature" Any`
+    t =    51.18s         Checking existence of `"editor.signature" Any`
+    t =    52.34s Waiting 8.0s for "editor.signature" Any to exist
+    t =    53.38s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.signature" Any`
+    t =    53.38s         Checking existence of `"editor.signature" Any`
+    t =    53.50s Tap "editor.signature" Any
+    t =    53.50s     Wait for se.example.snabbpdf to idle
+    t =    53.51s     Find the "editor.signature" Any
+    t =    53.60s     Check for interrupting elements affecting "editor.signature" Other
+    t =    53.64s     Synthesize event
+    t =    53.94s     Wait for se.example.snabbpdf to idle
+    t =    54.38s Waiting 5.0s for "sign.canvas" Any to exist
+    t =    55.39s     Checking `Expect predicate `existsNoRetry == 1` for object "sign.canvas" Any`
+    t =    55.39s         Checking existence of `"sign.canvas" Any`
+    t =    55.58s Press "sign.canvas" Any[0.10, 0.62] for 0.1 seconds, then drag to "sign.canvas" Any[0.16, 0.28] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    55.58s     Wait for se.example.snabbpdf to idle
+    t =    55.58s     Find the "sign.canvas" Any
+    t =    55.76s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    55.81s     Synthesize event
+    t =    55.81s         Find the "sign.canvas" ScrollView
+    t =    56.06s         Find the "sign.canvas" ScrollView
+    t =    56.24s         Find the "sign.canvas" ScrollView
+    t =    56.42s         Find the "sign.canvas" ScrollView
+    t =    56.61s         Find the "sign.canvas" ScrollView
+    t =    57.25s     Wait for se.example.snabbpdf to idle
+    t =    57.25s Press "sign.canvas" ScrollView[0.16, 0.28] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.22, 0.70] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    57.25s     Wait for se.example.snabbpdf to idle
+    t =    57.25s     Find the "sign.canvas" ScrollView
+    t =    57.47s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    57.55s     Synthesize event
+    t =    57.55s         Find the "sign.canvas" ScrollView
+    t =    57.76s         Find the "sign.canvas" ScrollView
+    t =    58.01s         Find the "sign.canvas" ScrollView
+    t =    58.18s         Find the "sign.canvas" ScrollView
+    t =    58.36s         Find the "sign.canvas" ScrollView
+    t =    59.01s     Wait for se.example.snabbpdf to idle
+    t =    59.01s Press "sign.canvas" ScrollView[0.22, 0.70] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.30, 0.40] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    59.01s     Wait for se.example.snabbpdf to idle
+    t =    59.01s     Find the "sign.canvas" ScrollView
+    t =    59.18s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    59.24s     Synthesize event
+    t =    59.25s         Find the "sign.canvas" ScrollView
+    t =    59.42s         Find the "sign.canvas" ScrollView
+    t =    59.59s         Find the "sign.canvas" ScrollView
+    t =    59.85s         Find the "sign.canvas" ScrollView
+    t =    60.03s         Find the "sign.canvas" ScrollView
+    t =    60.64s     Wait for se.example.snabbpdf to idle
+    t =    60.64s Press "sign.canvas" ScrollView[0.30, 0.40] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.36, 0.62] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    60.64s     Wait for se.example.snabbpdf to idle
+    t =    60.64s     Find the "sign.canvas" ScrollView
+    t =    60.81s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    60.87s     Synthesize event
+    t =    60.87s         Find the "sign.canvas" ScrollView
+    t =    61.05s         Find the "sign.canvas" ScrollView
+    t =    61.23s         Find the "sign.canvas" ScrollView
+    t =    61.43s         Find the "sign.canvas" ScrollView
+    t =    61.65s         Find the "sign.canvas" ScrollView
+    t =    62.23s     Wait for se.example.snabbpdf to idle
+    t =    62.23s Press "sign.canvas" ScrollView[0.36, 0.62] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.44, 0.34] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    62.23s     Wait for se.example.snabbpdf to idle
+    t =    62.23s     Find the "sign.canvas" ScrollView
+    t =    62.43s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    62.48s     Synthesize event
+    t =    62.48s         Find the "sign.canvas" ScrollView
+    t =    62.65s         Find the "sign.canvas" ScrollView
+    t =    62.86s         Find the "sign.canvas" ScrollView
+    t =    63.05s         Find the "sign.canvas" ScrollView
+    t =    63.30s         Find the "sign.canvas" ScrollView
+    t =    63.93s     Wait for se.example.snabbpdf to idle
+    t =    63.94s Press "sign.canvas" ScrollView[0.44, 0.34] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.50, 0.66] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    63.94s     Wait for se.example.snabbpdf to idle
+    t =    63.94s     Find the "sign.canvas" ScrollView
+    t =    64.13s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    64.20s     Synthesize event
+    t =    64.20s         Find the "sign.canvas" ScrollView
+    t =    64.40s         Find the "sign.canvas" ScrollView
+    t =    64.60s         Find the "sign.canvas" ScrollView
+    t =    64.82s         Find the "sign.canvas" ScrollView
+    t =    65.06s         Find the "sign.canvas" ScrollView
+    t =    65.71s     Wait for se.example.snabbpdf to idle
+    t =    65.72s Press "sign.canvas" ScrollView[0.50, 0.66] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.58, 0.30] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    65.72s     Wait for se.example.snabbpdf to idle
+    t =    65.72s     Find the "sign.canvas" ScrollView
+    t =    65.90s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    65.96s     Synthesize event
+    t =    65.96s         Find the "sign.canvas" ScrollView
+    t =    66.15s         Find the "sign.canvas" ScrollView
+    t =    66.34s         Find the "sign.canvas" ScrollView
+    t =    66.57s         Find the "sign.canvas" ScrollView
+    t =    66.81s         Find the "sign.canvas" ScrollView
+    t =    67.47s     Wait for se.example.snabbpdf to idle
+    t =    67.48s Press "sign.canvas" ScrollView[0.58, 0.30] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.64, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    67.48s     Wait for se.example.snabbpdf to idle
+    t =    67.48s     Find the "sign.canvas" ScrollView
+    t =    67.68s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    67.74s     Synthesize event
+    t =    67.74s         Find the "sign.canvas" ScrollView
+    t =    67.92s         Find the "sign.canvas" ScrollView
+    t =    68.08s         Find the "sign.canvas" ScrollView
+    t =    68.25s         Find the "sign.canvas" ScrollView
+    t =    68.46s         Find the "sign.canvas" ScrollView
+    t =    69.08s     Wait for se.example.snabbpdf to idle
+    t =    69.08s Press "sign.canvas" ScrollView[0.64, 0.60] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.74, 0.42] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    69.08s     Wait for se.example.snabbpdf to idle
+    t =    69.08s     Find the "sign.canvas" ScrollView
+    t =    69.25s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    69.30s     Synthesize event
+    t =    69.30s         Find the "sign.canvas" ScrollView
+    t =    69.49s         Find the "sign.canvas" ScrollView
+    t =    69.68s         Find the "sign.canvas" ScrollView
+    t =    69.85s         Find the "sign.canvas" ScrollView
+    t =    70.06s         Find the "sign.canvas" ScrollView
+    t =    70.64s     Wait for se.example.snabbpdf to idle
+    t =    70.64s Press "sign.canvas" ScrollView[0.74, 0.42] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.90, 0.50] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    70.64s     Wait for se.example.snabbpdf to idle
+    t =    70.64s     Find the "sign.canvas" ScrollView
+    t =    70.82s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    70.88s     Synthesize event
+    t =    70.88s         Find the "sign.canvas" ScrollView
+    t =    71.05s         Find the "sign.canvas" ScrollView
+    t =    71.22s         Find the "sign.canvas" ScrollView
+    t =    71.40s         Find the "sign.canvas" ScrollView
+    t =    71.64s         Find the "sign.canvas" ScrollView
+    t =    72.25s     Wait for se.example.snabbpdf to idle
+    t =    73.35s Added attachment named 'tr-07-signature-pad'
+    t =    73.35s Waiting 8.0s for "sign.done" Any to exist
+    t =    74.37s     Checking `Expect predicate `existsNoRetry == 1` for object "sign.done" Any`
+    t =    74.37s         Checking existence of `"sign.done" Any`
+    t =    74.50s Tap "sign.done" Any
+    t =    74.50s     Wait for se.example.snabbpdf to idle
+    t =    74.50s     Find the "sign.done" Any
+    t =    74.60s     Check for interrupting elements affecting "sign.done" Other
+    t =    74.65s     Synthesize event
+    t =    74.95s     Wait for se.example.snabbpdf to idle
+    t =    76.36s Waiting 8.0s for "editor.text" Any to exist
+    t =    77.38s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.text" Any`
+    t =    77.38s         Checking existence of `"editor.text" Any`
+    t =    77.46s Tap "editor.text" Any
+    t =    77.46s     Wait for se.example.snabbpdf to idle
+    t =    77.46s     Find the "editor.text" Any
+    t =    77.55s     Check for interrupting elements affecting "editor.text" Other
+    t =    77.59s     Synthesize event
+    t =    77.88s     Wait for se.example.snabbpdf to idle
+    t =    78.36s Waiting 5.0s for TextField (First Match) to exist
+    t =    79.37s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    79.37s         Checking existence of `TextField (First Match)`
+    t =    79.45s Tap TextField (First Match)
+    t =    79.45s     Wait for se.example.snabbpdf to idle
+    t =    79.45s     Find the TextField (First Match)
+    t =    79.51s     Check for interrupting elements affecting "ör. ad, tarih, kişisel numara" TextField
+    t =    79.59s     Synthesize event
+    t =    79.88s     Wait for se.example.snabbpdf to idle
+    t =    79.88s Type 'Ayşe Yılmaz, 2026-...' into "ör. ad, tarih, kişisel numara" TextField
+    t =    79.88s     Wait for se.example.snabbpdf to idle
+    t =    79.89s     Find the "ör. ad, tarih, kişisel numara" TextField
+    t =    80.06s     Check for interrupting elements affecting "ör. ad, tarih, kişisel numara" TextField
+    t =    80.30s     Synthesize event
+    t =    80.89s     Wait for se.example.snabbpdf to idle
+    t =    80.90s Checking existence of `"Ekle" Button`
+    t =    80.93s Tap "Ekle" Button
+    t =    80.94s     Wait for se.example.snabbpdf to idle
+    t =    80.94s     Find the "Ekle" Button
+    t =    80.97s     Check for interrupting elements affecting "Ekle" Button
+    t =    81.03s     Synthesize event
+    t =    81.34s     Wait for se.example.snabbpdf to idle
+    t =    82.70s Waiting 8.0s for "editor.highlight" Any to exist
+    t =    83.73s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.highlight" Any`
+    t =    83.73s         Checking existence of `"editor.highlight" Any`
+    t =    83.82s Tap "editor.highlight" Any
+    t =    83.83s     Wait for se.example.snabbpdf to idle
+    t =    83.83s     Find the "editor.highlight" Any
+    t =    83.91s     Check for interrupting elements affecting "editor.highlight" Other
+    t =    83.96s     Synthesize event
+    t =    84.25s     Wait for se.example.snabbpdf to idle
+    t =    84.25s Press Window (First Match)[0.16, 0.26] for 0.1 seconds, then drag to Window (First Match)[0.78, 0.28] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    84.25s     Wait for se.example.snabbpdf to idle
+    t =    84.25s     Find the Window (First Match)
+    t =    84.27s     Check for interrupting elements affecting Window
+    t =    84.31s     Synthesize event
+    t =    84.31s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    84.32s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    84.34s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    84.35s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    84.37s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    85.21s     Wait for se.example.snabbpdf to idle
+    t =    86.29s Added attachment named 'tr-08-sign'
+    t =    86.29s Waiting 8.0s for "editor.save" Any to exist
+    t =    87.31s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.save" Any`
+    t =    87.31s         Checking existence of `"editor.save" Any`
+    t =    87.35s Tap "editor.save" Any
+    t =    87.35s     Wait for se.example.snabbpdf to idle
+    t =    87.35s     Find the "editor.save" Any
+    t =    87.39s     Check for interrupting elements affecting "editor.save" Other
+    t =    87.43s     Synthesize event
+    t =    87.73s     Wait for se.example.snabbpdf to idle
+    t =    90.09s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    91.13s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    91.13s         Checking existence of `Button (Element at index 0)`
+    t =    91.15s Tap Button (Element at index 0)
+    t =    91.15s     Wait for se.example.snabbpdf to idle
+    t =    91.15s     Find the Button (Element at index 0)
+    t =    91.17s     Check for interrupting elements affecting "SnabbPDF" Button
+    t =    91.19s     Synthesize event
+    t =    91.48s     Wait for se.example.snabbpdf to idle
+    t =    92.92s Added attachment named 'tr-09-home-after'
+    t =    92.92s Terminate se.example.snabbpdf:11393
+    t =    93.93s Tear Down
+Test Case '-[SnabbPDFUITests.ScreenshotTests test2Turkish]' passed (93.967 seconds).
+Test Case '-[SnabbPDFUITests.ScreenshotTests test3English]' started.
+    t =     0.00s Start Test at 2026-11-27 09:03:08.726
+    t =     0.05s Set Up
+    t =     0.08s Open se.example.snabbpdf
+    t =     0.08s     Launch se.example.snabbpdf
+    t =     0.50s         Setting up automation session
+    t =     3.15s         Wait for se.example.snabbpdf to idle
+    t =     4.60s Waiting 30.0s for "tool.scan" Any to exist
+    t =     5.60s     Checking `Expect predicate `existsNoRetry == 1` for object "tool.scan" Any`
+    t =     5.60s         Checking existence of `"tool.scan" Any`
+    t =     6.82s Added attachment named 'en-01-home'
+    t =     6.82s Waiting 8.0s for "pro.button" Any to exist
+    t =     7.86s     Checking `Expect predicate `existsNoRetry == 1` for object "pro.button" Any`
+    t =     7.86s         Checking existence of `"pro.button" Any`
+    t =     7.87s Tap "pro.button" Any
+    t =     7.87s     Wait for se.example.snabbpdf to idle
+    t =     7.88s     Find the "pro.button" Any
+    t =     7.89s     Check for interrupting elements affecting "pro.button" Button
+    t =     7.93s     Synthesize event
+    t =     8.23s     Wait for se.example.snabbpdf to idle
+    t =    12.32s Added attachment named 'en-02-paywall'
+    t =    12.32s Waiting 8.0s for "paywall.close" Any to exist
+    t =    13.37s     Checking `Expect predicate `existsNoRetry == 1` for object "paywall.close" Any`
+    t =    13.37s         Checking existence of `"paywall.close" Any`
+    t =    13.44s Tap "paywall.close" Any
+    t =    13.44s     Wait for se.example.snabbpdf to idle
+    t =    13.44s     Find the "paywall.close" Any
+    t =    13.48s     Check for interrupting elements affecting "paywall.close" Other
+    t =    13.55s     Synthesize event
+    t =    13.83s     Wait for se.example.snabbpdf to idle
+    t =    15.21s Waiting 8.0s for "tool.merge" Any to exist
+    t =    16.24s     Checking `Expect predicate `existsNoRetry == 1` for object "tool.merge" Any`
+    t =    16.24s         Checking existence of `"tool.merge" Any`
+    t =    16.35s Tap "tool.merge" Any
+    t =    16.35s     Wait for se.example.snabbpdf to idle
+    t =    16.35s     Find the "tool.merge" Any
+    t =    16.45s     Check for interrupting elements affecting "tool.merge" Button
+    t =    16.49s     Synthesize event
+    t =    16.78s     Wait for se.example.snabbpdf to idle
+    t =    17.22s Waiting 5.0s for "merge.row" Any to exist
+    t =    18.26s     Checking `Expect predicate `existsNoRetry == 1` for object "merge.row" Any`
+    t =    18.26s         Checking existence of `"merge.row" Any`
+    t =    18.51s Tap "merge.row" Any
+    t =    18.51s     Wait for se.example.snabbpdf to idle
+    t =    18.51s     Find the "merge.row" Any
+    t =    18.55s     Check for interrupting elements affecting "merge.row" Button
+    t =    18.59s     Synthesize event
+    t =    18.88s     Wait for se.example.snabbpdf to idle
+    t =    18.88s Get number of matches for: Elements matching predicate '"merge.row" IN identifiers'
+    t =    18.93s Tap "merge.row" Any
+    t =    18.93s     Wait for se.example.snabbpdf to idle
+    t =    18.93s     Find the "merge.row" Any
+    t =    18.99s     Check for interrupting elements affecting "merge.row" Button
+    t =    19.04s     Synthesize event
+    t =    19.33s     Wait for se.example.snabbpdf to idle
+    t =    20.42s Added attachment named 'en-03-merge'
+    t =    20.42s Waiting 8.0s for "merge.cancel" Any to exist
+    t =    21.47s     Checking `Expect predicate `existsNoRetry == 1` for object "merge.cancel" Any`
+    t =    21.47s         Checking existence of `"merge.cancel" Any`
+    t =    21.52s Tap "merge.cancel" Any
+    t =    21.52s     Wait for se.example.snabbpdf to idle
+    t =    21.52s     Find the "merge.cancel" Any
+    t =    21.58s     Check for interrupting elements affecting "merge.cancel" Other
+    t =    21.63s     Synthesize event
+    t =    21.92s     Wait for se.example.snabbpdf to idle
+    t =    23.31s Waiting 8.0s for "file.Medical certificate" Any to exist
+    t =    24.32s     Checking `Expect predicate `existsNoRetry == 1` for object "file.Medical certificate" Any`
+    t =    24.32s         Checking existence of `"file.Medical certificate" Any`
+    t =    24.43s Tap "file.Medical certificate" Any
+    t =    24.43s     Wait for se.example.snabbpdf to idle
+    t =    24.44s     Find the "file.Medical certificate" Any
+    t =    24.59s     Check for interrupting elements affecting "file.Medical certificate" Button
+    t =    24.67s     Synthesize event
+    t =    24.96s     Wait for se.example.snabbpdf to idle
+    t =    27.26s Added attachment named 'en-04-document'
+    t =    27.26s Waiting 8.0s for "action.compress" Any to exist
+    t =    28.27s     Checking `Expect predicate `existsNoRetry == 1` for object "action.compress" Any`
+    t =    28.27s         Checking existence of `"action.compress" Any`
+    t =    28.33s Tap "action.compress" Any
+    t =    28.33s     Wait for se.example.snabbpdf to idle
+    t =    28.34s     Find the "action.compress" Any
+    t =    28.39s     Check for interrupting elements affecting "action.compress" Other
+    t =    28.44s     Synthesize event
+    t =    28.73s     Wait for se.example.snabbpdf to idle
+    t =    28.76s Waiting 5.0s for "compress.start" Any to exist
+    t =    29.79s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.start" Any`
+    t =    29.79s         Checking existence of `"compress.start" Any`
+    t =    30.00s Tap "compress.start" Any
+    t =    30.00s     Wait for se.example.snabbpdf to idle
+    t =    30.00s     Find the "compress.start" Any
+    t =    30.17s     Check for interrupting elements affecting "compress.start" Button
+    t =    30.23s     Synthesize event
+    t =    30.52s     Wait for se.example.snabbpdf to idle
+    t =    30.65s Waiting 120.0s for "compress.result" Any to exist
+    t =    31.66s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.result" Any`
+    t =    31.66s         Checking existence of `"compress.result" Any`
+    t =    33.17s Added attachment named 'en-05-compress'
+    t =    33.17s Waiting 8.0s for "compress.done" Any to exist
+    t =    34.26s     Checking `Expect predicate `existsNoRetry == 1` for object "compress.done" Any`
+    t =    34.26s         Checking existence of `"compress.done" Any`
+    t =    34.50s Tap "compress.done" Any
+    t =    34.50s     Wait for se.example.snabbpdf to idle
+    t =    34.50s     Find the "compress.done" Any
+    t =    34.64s     Check for interrupting elements affecting "compress.done" Other
+    t =    34.72s     Synthesize event
+    t =    35.04s     Wait for se.example.snabbpdf to idle
+    t =    36.42s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    37.46s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    37.46s         Checking existence of `Button (Element at index 0)`
+    t =    37.48s Tap Button (Element at index 0)
+    t =    37.48s     Wait for se.example.snabbpdf to idle
+    t =    37.48s     Find the Button (Element at index 0)
+    t =    37.50s     Check for interrupting elements affecting "SnabbPDF" Button
+    t =    37.54s     Synthesize event
+    t =    37.83s     Wait for se.example.snabbpdf to idle
+    t =    38.20s Waiting 8.0s for "file.Lease agreement" Any to exist
+    t =    39.28s     Checking `Expect predicate `existsNoRetry == 1` for object "file.Lease agreement" Any`
+    t =    39.28s         Checking existence of `"file.Lease agreement" Any`
+    t =    39.40s Tap "file.Lease agreement" Any
+    t =    39.40s     Wait for se.example.snabbpdf to idle
+    t =    39.40s     Find the "file.Lease agreement" Any
+    t =    39.52s     Check for interrupting elements affecting "file.Lease agreement" Button
+    t =    39.57s     Synthesize event
+    t =    39.86s     Wait for se.example.snabbpdf to idle
+    t =    42.25s Waiting 8.0s for "action.organize" Any to exist
+    t =    43.31s     Checking `Expect predicate `existsNoRetry == 1` for object "action.organize" Any`
+    t =    43.31s         Checking existence of `"action.organize" Any`
+    t =    43.37s Tap "action.organize" Any
+    t =    43.37s     Wait for se.example.snabbpdf to idle
+    t =    43.38s     Find the "action.organize" Any
+    t =    43.45s     Check for interrupting elements affecting "action.organize" Other
+    t =    43.50s     Synthesize event
+    t =    43.79s     Wait for se.example.snabbpdf to idle
+    t =    46.30s Added attachment named 'en-06-pages'
+    t =    46.30s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    47.39s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    47.39s         Checking existence of `Button (Element at index 0)`
+    t =    47.46s Tap Button (Element at index 0)
+    t =    47.46s     Wait for se.example.snabbpdf to idle
+    t =    47.46s     Find the Button (Element at index 0)
+    t =    47.48s     Check for interrupting elements affecting "Lease agreement" Button
+    t =    47.52s     Synthesize event
+    t =    47.82s     Wait for se.example.snabbpdf to idle
+    t =    49.18s Waiting 8.0s for "action.sign" Any to exist
+    t =    50.20s     Checking `Expect predicate `existsNoRetry == 1` for object "action.sign" Any`
+    t =    50.20s         Checking existence of `"action.sign" Any`
+    t =    50.26s Tap "action.sign" Any
+    t =    50.26s     Wait for se.example.snabbpdf to idle
+    t =    50.26s     Find the "action.sign" Any
+    t =    50.34s     Check for interrupting elements affecting "action.sign" Other
+    t =    50.39s     Synthesize event
+    t =    50.68s     Wait for se.example.snabbpdf to idle
+    t =    51.16s Waiting 10.0s for "editor.signature" Any to exist
+    t =    52.17s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.signature" Any`
+    t =    52.17s         Checking existence of `"editor.signature" Any`
+    t =    53.32s Waiting 8.0s for "editor.signature" Any to exist
+    t =    54.40s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.signature" Any`
+    t =    54.40s         Checking existence of `"editor.signature" Any`
+    t =    54.66s Tap "editor.signature" Any
+    t =    54.66s     Wait for se.example.snabbpdf to idle
+    t =    54.67s     Find the "editor.signature" Any
+    t =    54.78s     Check for interrupting elements affecting "editor.signature" Other
+    t =    54.84s     Synthesize event
+    t =    55.14s     Wait for se.example.snabbpdf to idle
+    t =    55.58s Waiting 5.0s for "sign.canvas" Any to exist
+    t =    56.58s     Checking `Expect predicate `existsNoRetry == 1` for object "sign.canvas" Any`
+    t =    56.58s         Checking existence of `"sign.canvas" Any`
+    t =    56.84s Press "sign.canvas" Any[0.10, 0.62] for 0.1 seconds, then drag to "sign.canvas" Any[0.16, 0.28] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    56.84s     Wait for se.example.snabbpdf to idle
+    t =    56.84s     Find the "sign.canvas" Any
+    t =    57.11s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    57.21s     Synthesize event
+    t =    57.21s         Find the "sign.canvas" ScrollView
+    t =    57.50s         Find the "sign.canvas" ScrollView
+    t =    57.73s         Find the "sign.canvas" ScrollView
+    t =    57.97s         Find the "sign.canvas" ScrollView
+    t =    58.20s         Find the "sign.canvas" ScrollView
+    t =    58.88s     Wait for se.example.snabbpdf to idle
+    t =    58.88s Press "sign.canvas" ScrollView[0.16, 0.28] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.22, 0.70] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    58.88s     Wait for se.example.snabbpdf to idle
+    t =    58.89s     Find the "sign.canvas" ScrollView
+    t =    59.35s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    59.46s     Synthesize event
+    t =    59.46s         Find the "sign.canvas" ScrollView
+    t =    59.75s         Find the "sign.canvas" ScrollView
+    t =    59.99s         Find the "sign.canvas" ScrollView
+    t =    60.22s         Find the "sign.canvas" ScrollView
+    t =    60.43s         Find the "sign.canvas" ScrollView
+    t =    61.17s     Wait for se.example.snabbpdf to idle
+    t =    61.17s Press "sign.canvas" ScrollView[0.22, 0.70] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.30, 0.40] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    61.17s     Wait for se.example.snabbpdf to idle
+    t =    61.18s     Find the "sign.canvas" ScrollView
+    t =    61.58s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    61.69s     Synthesize event
+    t =    61.69s         Find the "sign.canvas" ScrollView
+    t =    62.20s         Find the "sign.canvas" ScrollView
+    t =    62.49s         Find the "sign.canvas" ScrollView
+    t =    62.74s         Find the "sign.canvas" ScrollView
+    t =    62.98s         Find the "sign.canvas" ScrollView
+    t =    63.63s     Wait for se.example.snabbpdf to idle
+    t =    63.63s Press "sign.canvas" ScrollView[0.30, 0.40] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.36, 0.62] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    63.63s     Wait for se.example.snabbpdf to idle
+    t =    63.64s     Find the "sign.canvas" ScrollView
+    t =    63.87s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    63.93s     Synthesize event
+    t =    63.93s         Find the "sign.canvas" ScrollView
+    t =    64.16s         Find the "sign.canvas" ScrollView
+    t =    64.39s         Find the "sign.canvas" ScrollView
+    t =    64.64s         Find the "sign.canvas" ScrollView
+    t =    64.87s         Find the "sign.canvas" ScrollView
+    t =    65.56s     Wait for se.example.snabbpdf to idle
+    t =    65.56s Press "sign.canvas" ScrollView[0.36, 0.62] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.44, 0.34] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    65.56s     Wait for se.example.snabbpdf to idle
+    t =    65.56s     Find the "sign.canvas" ScrollView
+    t =    65.85s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    65.90s     Synthesize event
+    t =    65.90s         Find the "sign.canvas" ScrollView
+    t =    66.18s         Find the "sign.canvas" ScrollView
+    t =    66.54s         Find the "sign.canvas" ScrollView
+    t =    66.98s         Find the "sign.canvas" ScrollView
+    t =    67.25s         Find the "sign.canvas" ScrollView
+    t =    68.01s     Wait for se.example.snabbpdf to idle
+    t =    68.01s Press "sign.canvas" ScrollView[0.44, 0.34] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.50, 0.66] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    68.01s     Wait for se.example.snabbpdf to idle
+    t =    68.02s     Find the "sign.canvas" ScrollView
+    t =    68.27s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    68.33s     Synthesize event
+    t =    68.33s         Find the "sign.canvas" ScrollView
+    t =    68.62s         Find the "sign.canvas" ScrollView
+    t =    68.97s         Find the "sign.canvas" ScrollView
+    t =    69.26s         Find the "sign.canvas" ScrollView
+    t =    69.53s         Find the "sign.canvas" ScrollView
+    t =    70.26s     Wait for se.example.snabbpdf to idle
+    t =    70.26s Press "sign.canvas" ScrollView[0.50, 0.66] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.58, 0.30] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    70.26s     Wait for se.example.snabbpdf to idle
+    t =    70.27s     Find the "sign.canvas" ScrollView
+    t =    70.53s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    70.62s     Synthesize event
+    t =    70.62s         Find the "sign.canvas" ScrollView
+    t =    70.91s         Find the "sign.canvas" ScrollView
+    t =    71.24s         Find the "sign.canvas" ScrollView
+    t =    71.48s         Find the "sign.canvas" ScrollView
+    t =    71.71s         Find the "sign.canvas" ScrollView
+    t =    72.42s     Wait for se.example.snabbpdf to idle
+    t =    72.42s Press "sign.canvas" ScrollView[0.58, 0.30] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.64, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    72.42s     Wait for se.example.snabbpdf to idle
+    t =    72.43s     Find the "sign.canvas" ScrollView
+    t =    72.66s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    72.73s     Synthesize event
+    t =    72.73s         Find the "sign.canvas" ScrollView
+    t =    72.97s         Find the "sign.canvas" ScrollView
+    t =    73.19s         Find the "sign.canvas" ScrollView
+    t =    73.49s         Find the "sign.canvas" ScrollView
+    t =    73.73s         Find the "sign.canvas" ScrollView
+    t =    74.41s     Wait for se.example.snabbpdf to idle
+    t =    74.41s Press "sign.canvas" ScrollView[0.64, 0.60] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.74, 0.42] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    74.41s     Wait for se.example.snabbpdf to idle
+    t =    74.42s     Find the "sign.canvas" ScrollView
+    t =    74.65s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    74.70s     Synthesize event
+    t =    74.70s         Find the "sign.canvas" ScrollView
+    t =    74.94s         Find the "sign.canvas" ScrollView
+    t =    75.18s         Find the "sign.canvas" ScrollView
+    t =    75.46s         Find the "sign.canvas" ScrollView
+    t =    75.68s         Find the "sign.canvas" ScrollView
+    t =    76.32s     Wait for se.example.snabbpdf to idle
+    t =    76.32s Press "sign.canvas" ScrollView[0.74, 0.42] for 0.1 seconds, then drag to "sign.canvas" ScrollView[0.90, 0.50] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    76.32s     Wait for se.example.snabbpdf to idle
+    t =    76.32s     Find the "sign.canvas" ScrollView
+    t =    76.56s     Check for interrupting elements affecting "sign.canvas" ScrollView
+    t =    76.61s     Synthesize event
+    t =    76.61s         Find the "sign.canvas" ScrollView
+    t =    76.84s         Find the "sign.canvas" ScrollView
+    t =    77.08s         Find the "sign.canvas" ScrollView
+    t =    77.38s         Find the "sign.canvas" ScrollView
+    t =    77.61s         Find the "sign.canvas" ScrollView
+    t =    78.26s     Wait for se.example.snabbpdf to idle
+    t =    79.34s Added attachment named 'en-07-signature-pad'
+    t =    79.34s Waiting 8.0s for "sign.done" Any to exist
+    t =    80.40s     Checking `Expect predicate `existsNoRetry == 1` for object "sign.done" Any`
+    t =    80.40s         Checking existence of `"sign.done" Any`
+    t =    80.53s Tap "sign.done" Any
+    t =    80.53s     Wait for se.example.snabbpdf to idle
+    t =    80.53s     Find the "sign.done" Any
+    t =    80.70s     Check for interrupting elements affecting "sign.done" Other
+    t =    80.76s     Synthesize event
+    t =    81.05s     Wait for se.example.snabbpdf to idle
+    t =    82.47s Waiting 8.0s for "editor.text" Any to exist
+    t =    83.51s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.text" Any`
+    t =    83.51s         Checking existence of `"editor.text" Any`
+    t =    83.64s Tap "editor.text" Any
+    t =    83.64s     Wait for se.example.snabbpdf to idle
+    t =    83.64s     Find the "editor.text" Any
+    t =    83.78s     Check for interrupting elements affecting "editor.text" Other
+    t =    83.83s     Synthesize event
+    t =    84.13s     Wait for se.example.snabbpdf to idle
+    t =    84.59s Waiting 5.0s for TextField (First Match) to exist
+    t =    85.66s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    85.66s         Checking existence of `TextField (First Match)`
+    t =    85.76s Tap TextField (First Match)
+    t =    85.76s     Wait for se.example.snabbpdf to idle
+    t =    85.76s     Find the TextField (First Match)
+    t =    85.86s     Check for interrupting elements affecting "e.g. name, date, personal number" TextField
+    t =    85.95s     Synthesize event
+    t =    86.25s     Wait for se.example.snabbpdf to idle
+    t =    86.25s Type 'Anna Smith, 2026-1...' into "e.g. name, date, personal number" TextField
+    t =    86.25s     Wait for se.example.snabbpdf to idle
+    t =    86.27s     Find the "e.g. name, date, personal number" TextField
+    t =    86.50s     Check for interrupting elements affecting "e.g. name, date, personal number" TextField
+    t =    86.61s     Synthesize event
+    t =    87.18s     Wait for se.example.snabbpdf to idle
+    t =    87.19s Checking existence of `"Add" Button`
+    t =    87.22s Tap "Add" Button
+    t =    87.22s     Wait for se.example.snabbpdf to idle
+    t =    87.22s     Find the "Add" Button
+    t =    87.27s     Check for interrupting elements affecting "Add" Button
+    t =    87.35s     Synthesize event
+    t =    87.64s     Wait for se.example.snabbpdf to idle
+    t =    89.00s Waiting 8.0s for "editor.highlight" Any to exist
+    t =    90.05s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.highlight" Any`
+    t =    90.05s         Checking existence of `"editor.highlight" Any`
+    t =    90.18s Tap "editor.highlight" Any
+    t =    90.18s     Wait for se.example.snabbpdf to idle
+    t =    90.18s     Find the "editor.highlight" Any
+    t =    90.30s     Check for interrupting elements affecting "editor.highlight" Other
+    t =    90.35s     Synthesize event
+    t =    90.65s     Wait for se.example.snabbpdf to idle
+    t =    90.65s Press Window (First Match)[0.16, 0.26] for 0.1 seconds, then drag to Window (First Match)[0.78, 0.28] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    90.65s     Wait for se.example.snabbpdf to idle
+    t =    90.65s     Find the Window (First Match)
+    t =    90.67s     Check for interrupting elements affecting Window
+    t =    90.71s     Synthesize event
+    t =    90.71s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    90.72s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    90.74s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    90.76s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    90.78s         Find the Window at {{0.0, 0.0}, {393.0, 852.0}}
+    t =    91.64s     Wait for se.example.snabbpdf to idle
+    t =    92.72s Added attachment named 'en-08-sign'
+    t =    92.72s Waiting 8.0s for "editor.save" Any to exist
+    t =    93.72s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.save" Any`
+    t =    93.72s         Checking existence of `"editor.save" Any`
+    t =    93.79s Tap "editor.save" Any
+    t =    93.79s     Wait for se.example.snabbpdf to idle
+    t =    93.79s     Find the "editor.save" Any
+    t =    93.84s     Check for interrupting elements affecting "editor.save" Other
+    t =    93.89s     Synthesize event
+    t =    94.19s     Wait for se.example.snabbpdf to idle
+    t =    96.58s Waiting 5.0s for Button (Element at index 0) to exist
+    t =    97.61s     Checking `Expect predicate `existsNoRetry == 1` for object Button (Element at index 0)`
+    t =    97.61s         Checking existence of `Button (Element at index 0)`
+    t =    97.63s Tap Button (Element at index 0)
+    t =    97.63s     Wait for se.example.snabbpdf to idle
+    t =    97.64s     Find the Button (Element at index 0)
+    t =    97.68s     Check for interrupting elements affecting "SnabbPDF" Button
+    t =    97.72s     Synthesize event
+    t =    98.05s     Wait for se.example.snabbpdf to idle
+    t =    99.51s Added attachment named 'en-09-home-after'
+    t =    99.51s Terminate se.example.snabbpdf:16599
+    t =   100.59s Tear Down
+Test Case '-[SnabbPDFUITests.ScreenshotTests test3English]' passed (100.648 seconds).
+Test Suite 'ScreenshotTests' passed at 2026-11-27 09:04:49.375.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 300.810 (300.813) seconds
+Test Suite 'SnabbPDFUITests.xctest' passed at 2026-11-27 09:04:49.378.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 300.810 (300.816) seconds
+Test Suite 'All tests' passed at 2026-11-27 09:04:49.379.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 300.810 (300.818) seconds
+2026-11-27 09:04:50.754 xcodebuild[2955:13539] [MT] IDETestOperationsObserverDebug: 323.296 elapsed -- Testing started completed.
+2026-11-27 09:04:50.754 xcodebuild[2955:13539] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-27 09:04:50.754 xcodebuild[2955:13539] [MT] IDETestOperationsObserverDebug: 323.296 sec, +323.296 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/SnabbPDF/SnabbPDF/TestResults.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
